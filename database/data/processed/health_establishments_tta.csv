@@ -1,0 +1,300 @@
+﻿source_record_id,region,province,commune,establishment_name,category_code,category_name,data_year,source_file
+1,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Bir Anzarane,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+2,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Al Harchi,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+3,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Abdellah Hamou,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+4,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Bir Anzarane,CRSR,Centre de Référence en Santé de Reproduction,2025,ESSP_2025.xlsx
+5,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Bir Anzarane,CDTMR,Centre de Diagnostic et de Traitement des Maladies Respiratoires,2025,ESSP_2025.xlsx
+6,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Laboratoire (Siaap),LSP,Laboratoire de Santé Publique,2025,ESSP_2025.xlsx
+7,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Bades,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+8,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Sidi Abid,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+9,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Thanaoui,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+10,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),CALABONITA,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+11,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Bouayach (Mun.),Bni Bouayach,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+12,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Bouayach (Mun.),Bni Bouayach-II,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+13,Tanger-Tetouan-Al Hoceima,Al Hoceima,Imzouren (Mun.),Imzouren,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+14,Tanger-Tetouan-Al Hoceima,Al Hoceima,Targuist (Mun.),Targuist,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+15,Tanger-Tetouan-Al Hoceima,Al Hoceima,Targuist (Mun.),Hommane El Fatouaki,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+16,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ajdir (Mun.),Ajdir (Azghar),CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+17,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Gmil,B. Gmil Mestassa,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+18,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Gmil,Ibarranen,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+19,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Gmil Maksouline,Bni Gmil Maksouline,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+20,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Gmil Maksouline,El Hamri Omar,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+21,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Boufrah,Bni Boufrah,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+22,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Boufrah,Agni,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+23,Tanger-Tetouan-Al Hoceima,Al Hoceima,Senada,Senada,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+24,Tanger-Tetouan-Al Hoceima,Al Hoceima,Senada,Toufist,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+25,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,Ait youssef ou Ali(S.Bouafif),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+26,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,Azaghar (A. Youssef Ouali),DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+27,Tanger-Tetouan-Al Hoceima,Al Hoceima,Louta,Louta,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+28,Tanger-Tetouan-Al Hoceima,Al Hoceima,Arbaa Taourirt,Arbaa Taourirt,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+29,Tanger-Tetouan-Al Hoceima,Al Hoceima,Arbaa Taourirt,Ouaadia,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+30,Tanger-Tetouan-Al Hoceima,Al Hoceima,Chakrane,Chakrane,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+31,Tanger-Tetouan-Al Hoceima,Al Hoceima,Imrabten,Tamassint,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+32,Tanger-Tetouan-Al Hoceima,Al Hoceima,Nekkour,Nekkour,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+33,Tanger-Tetouan-Al Hoceima,Al Hoceima,Nekkour,Tazourakht,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+34,Tanger-Tetouan-Al Hoceima,Al Hoceima,Tifarouine,Tifarouine (Ait Taa),CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+35,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Ammart,Bni Ammart,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+36,Tanger-Tetouan-Al Hoceima,Al Hoceima,Sidi Bouzineb,Sidi Bouzineb,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+37,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Bchir,Bni Bchir (Bab Stot),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+38,Tanger-Tetouan-Al Hoceima,Al Hoceima,Sidi Boutmim,Sidi Boutmim,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+39,Tanger-Tetouan-Al Hoceima,Al Hoceima,Zarkt,Zarkat,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+40,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Ahmed Imoukzan,Bni Ahmed Imougzen (Admam),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+41,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Bounsar,Bni Bounsar,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+42,Tanger-Tetouan-Al Hoceima,Al Hoceima,Issaguen,Issaguen,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+43,Tanger-Tetouan-Al Hoceima,Al Hoceima,Issaguen,Azila,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+44,Tanger-Tetouan-Al Hoceima,Al Hoceima,Moulay Ahmed Cherif,My Ahmed cherif,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+45,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ketama,Tlet Ketama,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+46,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ketama,Tamlouguit,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+47,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ketama,Attout,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+48,Tanger-Tetouan-Al Hoceima,Al Hoceima,Tamsaout,Tamsaout,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+49,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Bouchibet,Tabarrant,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+50,Tanger-Tetouan-Al Hoceima,Al Hoceima,Taghzout,Taghzout,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+51,Tanger-Tetouan-Al Hoceima,Al Hoceima,Abdelghaya Souahel,Ikaouen,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+52,Tanger-Tetouan-Al Hoceima,Al Hoceima,Abdelghaya Souahel,Beni Ahmed,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+53,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Abdallah,Bni Abdellah,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+54,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Abdallah,Bousalah,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+55,Tanger-Tetouan-Al Hoceima,Al Hoceima,Bni Hadifa,Bni Hadifa,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+56,Tanger-Tetouan-Al Hoceima,Al Hoceima,Zaouiat Sidi Abdelkader,S.Abdelkader,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+57,Tanger-Tetouan-Al Hoceima,Al Hoceima,Zaouiat Sidi Abdelkader,Zaouyat Sidi Abdelkader,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+58,Tanger-Tetouan-Al Hoceima,Al Hoceima,Rouadi,Rouadi,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+59,Tanger-Tetouan-Al Hoceima,Al Hoceima,Rouadi,Tawasarte,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+60,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ait Kamra,Ait Kamra,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+61,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ait Kamra,Ait Zekri,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+62,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ait Kamra,Tazaghine,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+63,Tanger-Tetouan-Al Hoceima,Al Hoceima,Izemmouren,Izemmouren,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+64,Tanger-Tetouan-Al Hoceima,Al Hoceima,Izemmouren,Tala Youssef,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+65,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),El Haouta,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+66,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),Bab El Ain,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+67,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),Ain El Houzi,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+68,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),Gharouzime,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+69,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),Chafchaouen,CRSR,Centre de Référence en Santé de Reproduction,2025,ESSP_2025.xlsx
+70,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),Ain el houzi,CDTMR,Centre de Diagnostic et de Traitement des Maladies Respiratoires,2025,ESSP_2025.xlsx
+71,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tamorot,Tamorot,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+72,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tamorot,Maouassif,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+73,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tamorot,Hadaka,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+74,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bab Berred,Bab Berred,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+75,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bab Berred,Laanacer,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+76,Tanger-Tetouan-Al Hoceima,Chefchaouen,Iounane,Iounane,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+77,Tanger-Tetouan-Al Hoceima,Chefchaouen,Iounane,Aaloui,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+78,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Faghloum,Doukala,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+79,Tanger-Tetouan-Al Hoceima,Chefchaouen,Fifi,Fifi,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+80,Tanger-Tetouan-Al Hoceima,Chefchaouen,Fifi,Bni Yarzine,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+81,Tanger-Tetouan-Al Hoceima,Chefchaouen,Laghdir,Souk Lhad,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+82,Tanger-Tetouan-Al Hoceima,Chefchaouen,Laghdir,Aghran Kadi,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+83,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tanaqoub,Tanaqoub,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+84,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tanaqoub,Zaouite S. Youssef,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+85,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bab Taza,Bab Taza,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+86,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bab Taza,Magou,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+87,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bab Taza,khezana,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+88,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Darkoul,Bni Darkoul,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+89,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Darkoul,Chrafat,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+90,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Salah,Barkok,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+91,Tanger-Tetouan-Al Hoceima,Chefchaouen,Derdara,Derdara,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+92,Tanger-Tetouan-Al Hoceima,Chefchaouen,Mansoura,Mansoura,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+93,Tanger-Tetouan-Al Hoceima,Chefchaouen,Mansoura,Aydi,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+94,Tanger-Tetouan-Al Hoceima,Chefchaouen,Oued Malha,Malha,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+95,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Ahmed Cherqia,Bni Ahmed,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+96,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Ahmed Gharbia,Ksibat,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+97,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Ahmed Gharbia,Bni Mizar,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+98,Tanger-Tetouan-Al Hoceima,Chefchaouen,Talambote,Talambot,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+99,Tanger-Tetouan-Al Hoceima,Chefchaouen,Talambote,Kalaa,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+100,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Bouzra,Bou Ahmed,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+101,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Bouzra,Anaray,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+102,Tanger-Tetouan-Al Hoceima,Chefchaouen,Steha,Steha,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+103,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tassift,Tasift,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+104,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tizgane,Kaa Assrass,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+105,Tanger-Tetouan-Al Hoceima,Chefchaouen,Tizgane,Targha,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+106,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Rzine,Bni Rzine,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+107,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Rzine,Azaghar,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+108,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Rzine,Aoufas,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+109,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Smih,Bni Smih,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+110,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Smih,Boumazigh,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+111,Tanger-Tetouan-Al Hoceima,Chefchaouen,Amtar,Amtar,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+112,Tanger-Tetouan-Al Hoceima,Chefchaouen,M'tioua,Jabha,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+113,Tanger-Tetouan-Al Hoceima,Chefchaouen,M'tioua,Taglit,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+114,Tanger-Tetouan-Al Hoceima,Chefchaouen,Ouaouzgane,Ouaouzgane,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+115,Tanger-Tetouan-Al Hoceima,Chefchaouen,Ouaouzgane,Aguersif,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+116,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Selmane,Medieq,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+117,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Selmane,Assifane,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+118,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Selmane,Khmis Louta,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+119,Tanger-Tetouan-Al Hoceima,Chefchaouen,Bni Mansour,Ain Lahjar,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+120,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Jouamaa,Hakkama,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+121,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Ksar El Majaz,Ksar El Majaz,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+122,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Taghramt,Taghramt,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+123,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Anjra,Khmiss Anjra,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+124,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Ksar Sghir,Ksar Sghir,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+125,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Malloussa,Malloussa,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+126,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Al Bahraoyine,Nouinouich,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+127,Tanger-Tetouan-Al Hoceima,Fahs-Anjra,Al Bahraoyine,Bni Ouassine,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+128,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Ksar El Kbir,CRSR,Centre de Référence en Santé de Reproduction,2025,ESSP_2025.xlsx
+129,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),My Ali Boughaleb,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+130,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Khalkhali,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+131,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Sidi Kamel,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+132,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Bouchouika,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+133,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Moaskar,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+134,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Oulad Hmid,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+135,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Larache,CRSR,Centre de Référence en Santé de Reproduction,2025,ESSP_2025.xlsx
+136,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Hay El Jadid,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+137,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Kassaba,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+138,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Hay Nador,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+139,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Alwafaa,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+140,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Alwafaa,CDTMR,Centre de Diagnostic et de Traitement des Maladies Respiratoires,2025,ESSP_2025.xlsx
+141,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Laboratoire (Siaap),LSP,Laboratoire de Santé Publique,2025,ESSP_2025.xlsx
+142,Tanger-Tetouan-Al Hoceima,Larache,Laouamra,Laouamra,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+143,Tanger-Tetouan-Al Hoceima,Larache,Laouamra,Zlaoula,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+144,Tanger-Tetouan-Al Hoceima,Larache,Souk L'Qolla,L'qolla,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+145,Tanger-Tetouan-Al Hoceima,Larache,Souk L'Qolla,Souk Tlet,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+146,Tanger-Tetouan-Al Hoceima,Larache,Ksar Bjir,Ksar Bjir,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+147,Tanger-Tetouan-Al Hoceima,Larache,Zouada,Zouada,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+148,Tanger-Tetouan-Al Hoceima,Larache,Zouada,Snadla,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+149,Tanger-Tetouan-Al Hoceima,Larache,Bou Jedyane,Bou-Jedyane,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+150,Tanger-Tetouan-Al Hoceima,Larache,Tatoft,Tatoft,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+151,Tanger-Tetouan-Al Hoceima,Larache,Bni Arouss,Bni Arouss,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+152,Tanger-Tetouan-Al Hoceima,Larache,Bni Garfett,Bni Garfett,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+153,Tanger-Tetouan-Al Hoceima,Larache,Zaaroura,Zaaroura,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+154,Tanger-Tetouan-Al Hoceima,Larache,Zaaroura,Aouarmout,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+155,Tanger-Tetouan-Al Hoceima,Larache,Ayacha,Ayacha,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+156,Tanger-Tetouan-Al Hoceima,Larache,Ayacha,Ain Kssab,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+157,Tanger-Tetouan-Al Hoceima,Larache,Tazroute,Tazroute,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+158,Tanger-Tetouan-Al Hoceima,Larache,Tazroute,Tazroute,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+159,Tanger-Tetouan-Al Hoceima,Larache,Sahel,Sahel,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+160,Tanger-Tetouan-Al Hoceima,Larache,Rissana Chamalia,Rissana Chamalia,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+161,Tanger-Tetouan-Al Hoceima,Larache,Rissana Janoubia,Rissana Janoubia,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+162,Tanger-Tetouan-Al Hoceima,Larache,Souk Tolba,Oulad Lharti,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+163,Tanger-Tetouan-Al Hoceima,Larache,Oulad Ouchih,Snaija,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+164,Tanger-Tetouan-Al Hoceima,Larache,Oulad Ouchih,Oulad Ouchih,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+165,Tanger-Tetouan-Al Hoceima,Larache,Souaken,Souaken,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+166,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),Al Massira,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+167,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),S.Ahmed Bouhediane,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+168,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),My Thami,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+169,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),My Abdelleh Chrif,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+170,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),Bouhlal,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+171,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),9 Juillet,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+172,Tanger-Tetouan-Al Hoceima,Ouezzane,Masmouda,Masmouda,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+173,Tanger-Tetouan-Al Hoceima,Ouezzane,Masmouda,Fersiou,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+174,Tanger-Tetouan-Al Hoceima,Ouezzane,Mzefroune,Mzefroune,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+175,Tanger-Tetouan-Al Hoceima,Ouezzane,Sidi Redouane,Tmalous,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+176,Tanger-Tetouan-Al Hoceima,Ouezzane,Sidi Redouane,Sidi Redouane,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+177,Tanger-Tetouan-Al Hoceima,Ouezzane,Sidi Redouane,Zouakine,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+178,Tanger-Tetouan-Al Hoceima,Ouezzane,Bni Quolla,Bni Quolla,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+179,Tanger-Tetouan-Al Hoceima,Ouezzane,Bni Quolla,Rmila,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+180,Tanger-Tetouan-Al Hoceima,Ouezzane,Asjen,Asjen,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+181,Tanger-Tetouan-Al Hoceima,Ouezzane,Asjen,Amezou,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+182,Tanger-Tetouan-Al Hoceima,Ouezzane,Asjen,Zaytouna,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+183,Tanger-Tetouan-Al Hoceima,Ouezzane,Brikcha,Brikcha,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+184,Tanger-Tetouan-Al Hoceima,Ouezzane,Brikcha,Jabriene (Ferha),DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+185,Tanger-Tetouan-Al Hoceima,Ouezzane,Ain Beida,Ain Beida,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+186,Tanger-Tetouan-Al Hoceima,Ouezzane,Ain Beida,Bni Routen,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+187,Tanger-Tetouan-Al Hoceima,Ouezzane,Moqrisset,Moqrissat,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+188,Tanger-Tetouan-Al Hoceima,Ouezzane,Moqrisset,Asserdoune,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+189,Tanger-Tetouan-Al Hoceima,Ouezzane,Zoumi,Zoumi,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+190,Tanger-Tetouan-Al Hoceima,Ouezzane,Zoumi,Hamrya,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+191,Tanger-Tetouan-Al Hoceima,Ouezzane,Zoumi,Johra,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+192,Tanger-Tetouan-Al Hoceima,Ouezzane,Kalaat Bouqorra,Bouqorra,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+193,Tanger-Tetouan-Al Hoceima,Ouezzane,Kalaat Bouqorra,Bni Kaoulech,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+194,Tanger-Tetouan-Al Hoceima,Ouezzane,Lamjaara,Ain Dorrij,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+195,Tanger-Tetouan-Al Hoceima,Ouezzane,Lamjaara,Lmghessel,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+196,Tanger-Tetouan-Al Hoceima,Ouezzane,Ounnana,Ouanana,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+197,Tanger-Tetouan-Al Hoceima,Ouezzane,Ounnana,Ouled Bder,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+198,Tanger-Tetouan-Al Hoceima,Ouezzane,Ounnana,Fraoua,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+199,Tanger-Tetouan-Al Hoceima,Ouezzane,Sidi Ahmed Cherif,Sidi Ahmed Cherif,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+200,Tanger-Tetouan-Al Hoceima,Ouezzane,Sidi Bousber,Sidi Bousber,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+201,Tanger-Tetouan-Al Hoceima,Ouezzane,Sidi Bousber,Mesker,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+202,Tanger-Tetouan-Al Hoceima,Ouezzane,Teroual,Teroual,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+203,Tanger-Tetouan-Al Hoceima,Ouezzane,Teroual,Lalla Aicha,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+204,Tanger-Tetouan-Al Hoceima,Ouezzane,Zghira,Mestitef,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+205,Tanger-Tetouan-Al Hoceima,Ouezzane,Zghira,Zghira,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+206,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Assilah (Mun.),Merj Boutayeb,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+207,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Assilah (Mun.),El Marsa,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+208,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Bni Ouriaghel,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+209,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Jirari,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+210,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Bir Chifa,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+211,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Al Amal (2),CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+212,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),El mers Aouma,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+213,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Bni Touzine,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+214,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Dhar Kanfoud,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+215,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Aouama Gharbia,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+216,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),ACHENAD,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+217,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Mozart,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+218,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Roi Fahd,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+219,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Place Des Arenes,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+220,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Bni Makada (Souani),CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+221,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Lkhreb,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+222,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Labo. Epidemiologique,LSP,Laboratoire de Santé Publique,2025,ESSP_2025.xlsx
+223,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Tanja Ballia,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+224,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Mghogha,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+225,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Souani (Arrond.),Said Nouceiri (Bni Makada),CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+226,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Souani (Arrond.),Emsallah,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+227,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Souani (Arrond.),Hay Jadid,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+228,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Souani (Arrond.),Ben Dibane,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+229,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Souani (Arrond.),Branes,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+230,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Souani (Arrond.),Centre De Reference,CRSR,Centre de Référence en Santé de Reproduction,2025,ESSP_2025.xlsx
+231,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Jules Cot,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+232,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Dradeb,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+233,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Val Fleury,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+234,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Mesnana,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+235,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),C. Diagnostic Tuberculose,CDTMR,Centre de Diagnostic et de Traitement des Maladies Respiratoires,2025,ESSP_2025.xlsx
+236,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Gueznaia (Mun.),Gzenaya,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+237,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Aquouass Briech,Briech,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+238,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Had Al Gharbia,Had Gharbia,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+239,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Sahel Chamali,Mejlaou,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+240,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Sidi Lyamani,Sidi Lyamani,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+241,Tanger-Tetouan-Al Hoceima,Tanger Assilah,HJAR ENNHAL,Hjar Nhal,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+242,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Laaouama,Gouaret,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+243,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Sebt Azzinate,Zinate,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+244,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Manzla,El Menzla ( Barr. El Hachef),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+245,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Dar Chaoui,Dar Chaoui,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+246,Tanger-Tetouan-Al Hoceima,Tetouan,Oued Laou (Mun.),Oued Laou,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+247,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Sidi Talha,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+248,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Kassabah (Dersa Ii),CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+249,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Dersa Iii (Balinio),CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+250,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Tabola,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+251,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Dar Morsya,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+252,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Nakkata,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+253,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),CDTMR,CDTMR,Centre de Diagnostic et de Traitement des Maladies Respiratoires,2025,ESSP_2025.xlsx
+254,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Tetouan (Hôpital),LSP,Laboratoire de Santé Publique,2025,ESSP_2025.xlsx
+255,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Koratt Sebat,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+256,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Cite Scolaire,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+257,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Dersa,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+258,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Samsa,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+259,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Mallah,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+260,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Mhannech,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+261,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),My Hassan,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+262,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Sidi Frij,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+263,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Touilaa,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+264,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Coelma,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+265,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Boujara (Aviation),CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+266,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Bab Tout,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+267,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Tetouan,CRSR,Centre de Référence en Santé de Reproduction,2025,ESSP_2025.xlsx
+268,Tanger-Tetouan-Al Hoceima,Tetouan,AL Kharroub,Dchar Tnine,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+269,Tanger-Tetouan-Al Hoceima,Tetouan,Bni Harchen,Bni Harchen,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+270,Tanger-Tetouan-Al Hoceima,Tetouan,Jbel Lahbib,Jbel Hbib,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+271,Tanger-Tetouan-Al Hoceima,Tetouan,Mallalienne,Mallalienne,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+272,Tanger-Tetouan-Al Hoceima,Tetouan,Saddina,Saddina,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+273,Tanger-Tetouan-Al Hoceima,Tetouan,Bghaghza,Had Bghaghza,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+274,Tanger-Tetouan-Al Hoceima,Tetouan,Bni Idder,Bni Idder,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+275,Tanger-Tetouan-Al Hoceima,Tetouan,Sahtryine,Amzal,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+276,Tanger-Tetouan-Al Hoceima,Tetouan,Ain Lahsan,Fondaq,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+277,Tanger-Tetouan-Al Hoceima,Tetouan,Souk Kdim,Souk Kdim,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+278,Tanger-Tetouan-Al Hoceima,Tetouan,Azla,Azla,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+279,Tanger-Tetouan-Al Hoceima,Tetouan,Azla,Dar Allalou,DR,Dispensaire Rural,2025,ESSP_2025.xlsx
+280,Tanger-Tetouan-Al Hoceima,Tetouan,Zaitoune,Zaitoun (Beni Salah),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+281,Tanger-Tetouan-Al Hoceima,Tetouan,Dar Bni Karrich,Ben Karrich,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+282,Tanger-Tetouan-Al Hoceima,Tetouan,Zinat,Zinate (Dar En-Nia),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+283,Tanger-Tetouan-Al Hoceima,Tetouan,Bni Said,Bni Said (Chrouda),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+284,Tanger-Tetouan-Al Hoceima,Tetouan,Zaouiat Sidi Kacem,Tassift (Amsa),CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+285,Tanger-Tetouan-Al Hoceima,Tetouan,Al Hamra,Beni Hassan,CSR-2,Centre de Santé Rural niveau 2,2025,ESSP_2025.xlsx
+286,Tanger-Tetouan-Al Hoceima,Tetouan,Al Oued,Khazzan Laou,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+287,Tanger-Tetouan-Al Hoceima,Tetouan,Bni Leit,Timizar,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+288,Tanger-Tetouan-Al Hoceima,Tetouan,Oulad Ali Mansour,Ichouchen,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+289,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,M'Diq (Mun.),Quartier Istiqlal,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+290,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,M'Diq (Mun.),El kelaa,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+291,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Fnideq (Mun.),Fnideq,CSU-2,Centre de Santé Urbain niveau 2,2025,ESSP_2025.xlsx
+292,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Fnideq (Mun.),Al Massira (Condessa),CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+293,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Fnideq (Mun.),Mdiq Fnideq (My Rachid),CRSR,Centre de Référence en Santé de Reproduction,2025,ESSP_2025.xlsx
+294,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Fnideq (Mun.),Mdiq Fnideq (My Rachid),CDTMR,Centre de Diagnostic et de Traitement des Maladies Respiratoires,2025,ESSP_2025.xlsx
+295,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Martil (Mun.),Miramar,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+296,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Martil (Mun.),Ahrik,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+297,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Martil (Mun.),Diza,CSU-1,Centre de Santé Urbain niveau 1,2025,ESSP_2025.xlsx
+298,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Belyounech,Belyounech,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
+299,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Allyene,Allyine,CSR-1,Centre de Santé Rural niveau 1,2025,ESSP_2025.xlsx
