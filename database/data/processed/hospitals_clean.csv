@@ -1,0 +1,185 @@
+﻿source_record_id,region,province,commune,establishment_name,category_code,data_year,source_file
+1,Tanger-Tetouan-Al Hoceima,Al Hoceima,Imzouren (Mun.),Imzouren,HPr,2025,Liste_hopitaux_2025.xlsx
+2,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+3,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),C. d'oncologie d'Al Hoceima,CRO,2025,Liste_hopitaux_2025.xlsx
+4,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,Mohammed VI,HP,2025,Liste_hopitaux_2025.xlsx
+5,Tanger-Tetouan-Al Hoceima,Al Hoceima,Targuist (Mun.),Targuist,HPr,2025,Liste_hopitaux_2025.xlsx
+6,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+7,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Ksar El Kebir,HPr,2025,Liste_hopitaux_2025.xlsx
+8,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Lalla Meriem,HP,2025,Liste_hopitaux_2025.xlsx
+9,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),Abou Kacem Zahraoui,HP,2025,Liste_hopitaux_2025.xlsx
+10,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Assilah (Mun.),Assilah,HPr,2025,Liste_hopitaux_2025.xlsx
+11,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Mohamed V,HR,2025,Liste_hopitaux_2025.xlsx
+12,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Al Kortobi,HR,2025,Liste_hopitaux_2025.xlsx
+13,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Duc De Tovar,HR,2025,Liste_hopitaux_2025.xlsx
+14,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Centre d'oncologie,HIR,2025,Liste_hopitaux_2025.xlsx
+15,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Mohammed Vi,HPr,2025,Liste_hopitaux_2025.xlsx
+16,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Gueznaia (Mun.),Hôpital mère enfant Mohamed VI,HIR,2025,Liste_hopitaux_2025.xlsx
+17,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Gueznaia (Mun.),Hôpital psychiatrique Mohamed VI,CPU,2025,Liste_hopitaux_2025.xlsx
+18,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Gueznaia (Mun.),Hôpital des spécialité Mohamed VI,HIR,2025,Liste_hopitaux_2025.xlsx
+19,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Arrazi,HPsyR,2025,Liste_hopitaux_2025.xlsx
+20,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Hôpital.Civil,HP,2025,Liste_hopitaux_2025.xlsx
+21,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Errazi,HPsyP,2025,Liste_hopitaux_2025.xlsx
+22,Tanger-Tetouan-Al Hoceima,Tetouan,Dar Bni Karrich,Ben Karrich,HP,2025,Liste_hopitaux_2025.xlsx
+23,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Fnideq (Mun.),Hassan II,HPr,2025,Liste_hopitaux_2025.xlsx
+24,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,M'Diq (Mun.),Mohammed VI,HP,2025,Liste_hopitaux_2025.xlsx
+25,Oriental,Berkane,Ahfir (Mun.),Ahfir,HPr,2025,Liste_hopitaux_2025.xlsx
+26,Oriental,Berkane,Berkane (Mun.),Edderak,HP,2025,Liste_hopitaux_2025.xlsx
+27,Oriental,Berkane,Saidia (Mun.),Saidia,HPr,2025,Liste_hopitaux_2025.xlsx
+28,Oriental,Driouch,Driouch (Mun.),Driouch,HP,2025,Liste_hopitaux_2025.xlsx
+29,Oriental,Driouch,Midar (Mun.),Midar,HPr,2025,Liste_hopitaux_2025.xlsx
+30,Oriental,Figuig,Bouarfa (Mun.),Hassan II,HP,2025,Liste_hopitaux_2025.xlsx
+31,Oriental,Figuig,Talsint,Talsint,HPr,2025,Liste_hopitaux_2025.xlsx
+32,Oriental,Figuig,Figuig (Mun.),Figuig,HPr,2025,Liste_hopitaux_2025.xlsx
+33,Oriental,Guercif,Guercif (Mun.),Guercif,HP,2025,Liste_hopitaux_2025.xlsx
+34,Oriental,Jerada,Laaouinate,Jrada,HP,2025,Liste_hopitaux_2025.xlsx
+35,Oriental,Nador,Zaio (Mun.),Zaio,HPr,2025,Liste_hopitaux_2025.xlsx
+36,Oriental,Nador,Nador (Mun.),Hassani,HP,2025,Liste_hopitaux_2025.xlsx
+37,Oriental,Nador,Al Aaroui (Mun.),Mohammed Vi,HPr,2025,Liste_hopitaux_2025.xlsx
+38,Oriental,Oujda Angad,Oujda (Mun.),Al Farabi,HR,2025,Liste_hopitaux_2025.xlsx
+39,Oriental,Oujda Angad,Oujda (Mun.),Centre Régional d'oncologie,HIR,2025,Liste_hopitaux_2025.xlsx
+40,Oriental,Oujda Angad,Oujda (Mun.),Hôpital Psychiatrique,CPU,2025,Liste_hopitaux_2025.xlsx
+41,Oriental,Oujda Angad,Oujda (Mun.),Hôpital des Spécialitéss,HIR,2025,Liste_hopitaux_2025.xlsx
+42,Oriental,Oujda Angad,Oujda (Mun.),Hôpital Mère-Enfant,HIR,2025,Liste_hopitaux_2025.xlsx
+43,Oriental,Taourirt,Taourirt (Mun.),Taourirt,HP,2025,Liste_hopitaux_2025.xlsx
+44,Oriental,Taourirt,El Aioun Sidi Mellouk (Mun.),HPr Laayoune Sidi Mellouk,HPr,2025,Liste_hopitaux_2025.xlsx
+45,Fès-Meknès,Meknes,Meknès (Mun.),Sidi Said,HP,2025,Liste_hopitaux_2025.xlsx
+46,Fès-Meknès,Meknes,Meknès (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+47,Fès-Meknès,Meknes,Meknès (Mun.),Pagnon,HP,2025,Liste_hopitaux_2025.xlsx
+48,Fès-Meknès,Meknes,Meknès (Mun.),Moulay Ismail,HP,2025,Liste_hopitaux_2025.xlsx
+49,Fès-Meknès,Meknes,Meknès (Mun.),Centre d'oncologie,CRO,2025,Liste_hopitaux_2025.xlsx
+50,Fès-Meknès,Boulemane,Missour (Mun.),Marche Verte,HP,2025,Liste_hopitaux_2025.xlsx
+51,Fès-Meknès,Boulemane,Outat El Haj (Mun.),S. Ahmed B. Driss Missouri,HPr,2025,Liste_hopitaux_2025.xlsx
+52,Fès-Meknès,El Hajeb,El Hajeb (Mun.),Prince My Hassan,HP,2025,Liste_hopitaux_2025.xlsx
+53,Fès-Meknès,Fes,El Mariniyine (Arrond.),Ibn Al Khatib,HR,2025,Liste_hopitaux_2025.xlsx
+54,Fès-Meknès,Fes,El Mariniyine (Arrond.),Ibn Al Hassan,CPU,2025,Liste_hopitaux_2025.xlsx
+55,Fès-Meknès,Fes,Agdal (Arrond.),Al Ghassani,HR,2025,Liste_hopitaux_2025.xlsx
+56,Fès-Meknès,Fes,Agdal (Arrond.),Ibn Al Baitar,HR,2025,Liste_hopitaux_2025.xlsx
+57,Fès-Meknès,Fes,Saiss (Arrond.),Hôpital d'Oncologie,HIR,2025,Liste_hopitaux_2025.xlsx
+58,Fès-Meknès,Fes,Saiss (Arrond.),Hôpital des spécialités,HIR,2025,Liste_hopitaux_2025.xlsx
+59,Fès-Meknès,Fes,Saiss (Arrond.),Hôpital Mère-Enfant,HIR,2025,Liste_hopitaux_2025.xlsx
+60,Fès-Meknès,Fes,Fès-Médina (Arrond.),Omar Drissi,HIR,2025,Liste_hopitaux_2025.xlsx
+61,Fès-Meknès,Ifrane,Ifrane (Mun.),Ifrane,HPr,2025,Liste_hopitaux_2025.xlsx
+62,Fès-Meknès,Ifrane,Azrou (Mun.),20 Aout (Azrou),HP,2025,Liste_hopitaux_2025.xlsx
+63,Fès-Meknès,Sefrou,Sefrou (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+64,Fès-Meknès,Taounate,Ghafsai (Mun.),Hassan II,HPr,2025,Liste_hopitaux_2025.xlsx
+65,Fès-Meknès,Taounate,Taounate (Mun.),Taounate,HP,2025,Liste_hopitaux_2025.xlsx
+66,Fès-Meknès,Taza,Taza (Mun.),Ibn Baja,HP,2025,Liste_hopitaux_2025.xlsx
+67,Rabat-Salé-Kénitra,Kenitra,Kénitra (Mun.),Al Idrissi,HP,2025,Liste_hopitaux_2025.xlsx
+68,Rabat-Salé-Kénitra,Kenitra,Kénitra (Mun.),Azzamouri,HP,2025,Liste_hopitaux_2025.xlsx
+69,Rabat-Salé-Kénitra,Kenitra,Souk El Arbaa (Mun.),Zoubir Skirej,HPr,2025,Liste_hopitaux_2025.xlsx
+70,Rabat-Salé-Kénitra,Khémisset,Khémisset (Mun.),Khémisset,HP,2025,Liste_hopitaux_2025.xlsx
+71,Rabat-Salé-Kénitra,Khémisset,Rommani (Mun.),Roummani,HPr,2025,Liste_hopitaux_2025.xlsx
+72,Rabat-Salé-Kénitra,Khémisset,Tiflet (Mun.),Tiflet,HPr,2025,Liste_hopitaux_2025.xlsx
+73,Rabat-Salé-Kénitra,Rabat,Agdal Riyad (Arrond.),Ibn Sina,HIR,2025,Liste_hopitaux_2025.xlsx
+74,Rabat-Salé-Kénitra,Rabat,Agdal Riyad (Arrond.),Hôpital Des Spécialités,HIR,2025,Liste_hopitaux_2025.xlsx
+75,Rabat-Salé-Kénitra,Rabat,Agdal Riyad (Arrond.),Maternité Souissi,HIR,2025,Liste_hopitaux_2025.xlsx
+76,Rabat-Salé-Kénitra,Rabat,Agdal Riyad (Arrond.),Hôpital D'enfants,HIR,2025,Liste_hopitaux_2025.xlsx
+77,Rabat-Salé-Kénitra,Rabat,Agdal Riyad (Arrond.),Maternité Orangers,HIR,2025,Liste_hopitaux_2025.xlsx
+78,Rabat-Salé-Kénitra,Rabat,Agdal Riyad (Arrond.),Med Ben Abdellah,HIR,2025,Liste_hopitaux_2025.xlsx
+79,Rabat-Salé-Kénitra,Rabat,Hassan (Arrond.),Moulay Youssef (Ancien hôpital de Rabat),HR,2025,Liste_hopitaux_2025.xlsx
+80,Rabat-Salé-Kénitra,Salé,Tabriquet (Arrond.),My Youssef,HIR,2025,Liste_hopitaux_2025.xlsx
+81,Rabat-Salé-Kénitra,Salé,Tabriquet (Arrond.),Arrazi,CPU,2025,Liste_hopitaux_2025.xlsx
+82,Rabat-Salé-Kénitra,Salé,Bab Lamrissa (Arrond.),El Ayachi,HIR,2025,Liste_hopitaux_2025.xlsx
+83,Rabat-Salé-Kénitra,Salé,Hssaine (Arrond.),Moulay Abdellah (Hôp.préféctoral),HP,2025,Liste_hopitaux_2025.xlsx
+84,Rabat-Salé-Kénitra,Sidi Kacem,Jorf El Melha (Mun.),Jorf Elmelha,HPr,2025,Liste_hopitaux_2025.xlsx
+85,Rabat-Salé-Kénitra,Sidi Kacem,Sidi Kacem (Mun.),Sidi Kacem,HP,2025,Liste_hopitaux_2025.xlsx
+86,Rabat-Salé-Kénitra,Sidi Slimane,Sidi Slimane (Mun.),Sidi Slimane,HP,2025,Liste_hopitaux_2025.xlsx
+87,Rabat-Salé-Kénitra,Skhirate-Temara,Témara (Mun.),Princesse Lalla Aicha (Ancien Sidi Lahcen),HP,2025,Liste_hopitaux_2025.xlsx
+88,Béni Mellal-Khénifra,Azilal,Demnate (Mun.),Demnate,HPr,2025,Liste_hopitaux_2025.xlsx
+89,Béni Mellal-Khénifra,Azilal,Azilal (Mun.),Haut Atlas Central,HP,2025,Liste_hopitaux_2025.xlsx
+90,Béni Mellal-Khénifra,Beni Mellal,Kasba Tadla (Mun.),Moulay Ismail,HPr,2025,Liste_hopitaux_2025.xlsx
+91,Béni Mellal-Khénifra,Beni Mellal,Béni Mellal (Mun.),Beni Mellal,HR,2025,Liste_hopitaux_2025.xlsx
+92,Béni Mellal-Khénifra,Beni Mellal,Ouled M'Barek,Beni Mellal,CRO,2025,Liste_hopitaux_2025.xlsx
+93,Béni Mellal-Khénifra,Fkih Ben Saleh,Fquih Ben Salah (Mun.),Fquih Ben Salah,HP,2025,Liste_hopitaux_2025.xlsx
+94,Béni Mellal-Khénifra,Fkih Ben Saleh,Fquih Ben Salah (Mun.),Souk Sebt,HPr,2025,Liste_hopitaux_2025.xlsx
+95,Béni Mellal-Khénifra,Khenifra,M'Rirt (Mun.),M'Rirt,HPr,2025,Liste_hopitaux_2025.xlsx
+96,Béni Mellal-Khénifra,Khenifra,Khenifra (Mun.),Khenifra,HP,2025,Liste_hopitaux_2025.xlsx
+97,Béni Mellal-Khénifra,Khouribga,Oued Zem (Mun.),Oued.Zem,HPr,2025,Liste_hopitaux_2025.xlsx
+98,Béni Mellal-Khénifra,Khouribga,Bejaad (Mun.),Mohamed VI,HPr,2025,Liste_hopitaux_2025.xlsx
+99,Béni Mellal-Khénifra,Khouribga,Khouribga (Mun.),Hassan II,HP,2025,Liste_hopitaux_2025.xlsx
+100,Casablanca-Settat,Benslimane,Benslimane (Mun.),Benslimane (Hassan II),HP,2025,Liste_hopitaux_2025.xlsx
+101,Casablanca-Settat,Berrechid,Berrechid (Mun.),Berrchid,HP,2025,Liste_hopitaux_2025.xlsx
+102,Casablanca-Settat,Berrechid,Berrechid (Mun.),Errazi,HPsyP,2025,Liste_hopitaux_2025.xlsx
+103,Casablanca-Settat,El Jadida,El Jadida (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+104,Casablanca-Settat,El Jadida,Azemmour (Mun.),Azemmour,HPr,2025,Liste_hopitaux_2025.xlsx
+105,Casablanca-Settat,Mediouna,Mediouna (Mun.),Mediouna,HP,2025,Liste_hopitaux_2025.xlsx
+106,Casablanca-Settat,Mediouna,Sidi Hajjaj Oued Hassar,Tit Mellil,HPsyP,2025,Liste_hopitaux_2025.xlsx
+107,Casablanca-Settat,Mohammedia,Mohammadia (Mun.),My Abdellah,HP,2025,Liste_hopitaux_2025.xlsx
+108,Casablanca-Settat,Nouaceur,Dar Bouazza (Mun.),Prince My Hassan,HP,2025,Liste_hopitaux_2025.xlsx
+109,Casablanca-Settat,Nouaceur,Bouskoura (Mun.),Bouskoura,HPr,2025,Liste_hopitaux_2025.xlsx
+110,Casablanca-Settat,Settat,Ben Ahmed (Mun.),Ben Ahmed,HPr,2025,Liste_hopitaux_2025.xlsx
+111,Casablanca-Settat,Settat,Settat (Mun.),Hassan II,HP,2025,Liste_hopitaux_2025.xlsx
+112,Casablanca-Settat,Sidi Bennour,Sidi Bennour (Mun.),Sidi Bennour,HP,2025,Liste_hopitaux_2025.xlsx
+113,Casablanca-Settat,Sidi Bennour,Zemamra (Mun.),Zmamra,HPr,2025,Liste_hopitaux_2025.xlsx
+114,Casablanca-Settat,Casablanca Anfa,Sidi Belyout (Arrond.),My Youssef,HR,2025,Liste_hopitaux_2025.xlsx
+115,Casablanca-Settat,Casablanca Anfa,El Maarif (Arrond.),20 Aout 1953,HIR,2025,Liste_hopitaux_2025.xlsx
+116,Casablanca-Settat,Casablanca Anfa,El Maarif (Arrond.),Ibn Rochd,HIR,2025,Liste_hopitaux_2025.xlsx
+117,Casablanca-Settat,Casablanca Anfa,El Maarif (Arrond.),Hôpital D'enfants,HIR,2025,Liste_hopitaux_2025.xlsx
+118,Casablanca-Settat,Al Fida-Mers Sultan,Al-Fida (Arrond.),Mohamed Baouafi,HP,2025,Liste_hopitaux_2025.xlsx
+119,Casablanca-Settat,Aïn Sebaâ-Hay Mohammadi,Hay Mohammadi (Arrond.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+120,Casablanca-Settat,Hay Hassani,Hay-Hassani (Arrond.),El Hassani,HP,2025,Liste_hopitaux_2025.xlsx
+121,Casablanca-Settat,Aïn Chok,Aîn-Chock (Arrond.),Centre de Léprologie,HP,2025,Liste_hopitaux_2025.xlsx
+122,Casablanca-Settat,Aïn Chok,Aîn-Chock (Arrond.),Mohamed Sekkat,HP,2025,Liste_hopitaux_2025.xlsx
+123,Casablanca-Settat,Sidi Bernoussi,Sidi Bernoussi (Arrond.),Al Mansour,HP,2025,Liste_hopitaux_2025.xlsx
+124,Casablanca-Settat,Sidi Bernoussi,Sidi Moumen (Arrond.),HPr Sidi Moumen,HPr,2025,Liste_hopitaux_2025.xlsx
+125,Casablanca-Settat,Ben Msick,Ben M'Sick (Arrond.),Ben Msick,HP,2025,Liste_hopitaux_2025.xlsx
+126,Casablanca-Settat,Moulay Rachid,Sidi Othmane (Arrond.),Sidi Othmane,HP,2025,Liste_hopitaux_2025.xlsx
+127,Marrakech-Safi,Al Haouz,Tahannaout (Mun.),Mohammed VI,HP,2025,Liste_hopitaux_2025.xlsx
+128,Marrakech-Safi,Chichaoua,Imintanoute (Mun.),Imintanoute,HPr,2025,Liste_hopitaux_2025.xlsx
+129,Marrakech-Safi,Chichaoua,Chichaoua (Mun.),Mohamed Vi,HP,2025,Liste_hopitaux_2025.xlsx
+130,Marrakech-Safi,El Kelaa Des Sraghna,Tamallalt (Mun.),Princesse Lalla Khadija,HPr,2025,Liste_hopitaux_2025.xlsx
+131,Marrakech-Safi,El Kelaa Des Sraghna,El Kelaâ des Sraghna (Mun.),Assalama,HP,2025,Liste_hopitaux_2025.xlsx
+132,Marrakech-Safi,El Kelaa Des Sraghna,El Kelaâ des Sraghna (Mun.),Hôpital psychiatrique,HPsyP,2025,Liste_hopitaux_2025.xlsx
+133,Marrakech-Safi,Essaouira,Essaouira (Mun.),Sidi Med Ben Abdellah,HP,2025,Liste_hopitaux_2025.xlsx
+134,Marrakech-Safi,Marrakech,Marrakech-Médina (Arrond.),Ibn Zohr,HR,2025,Liste_hopitaux_2025.xlsx
+135,Marrakech-Safi,Marrakech,Marrakech-Médina (Arrond.),El Antaki,HR,2025,Liste_hopitaux_2025.xlsx
+136,Marrakech-Safi,Marrakech,Saada,Saada,HPsyR,2025,Liste_hopitaux_2025.xlsx
+137,Marrakech-Safi,Marrakech,Gueliz (Arrond.),Ibn Tofeil,HIR,2025,Liste_hopitaux_2025.xlsx
+138,Marrakech-Safi,Marrakech,Gueliz (Arrond.),Ibn Nafis,CPU,2025,Liste_hopitaux_2025.xlsx
+139,Marrakech-Safi,Marrakech,Gueliz (Arrond.),Hopital Mère-Enfant,HIR,2025,Liste_hopitaux_2025.xlsx
+140,Marrakech-Safi,Marrakech,Gueliz (Arrond.),Centre d'Hématologie Oncologie,HIR,2025,Liste_hopitaux_2025.xlsx
+141,Marrakech-Safi,Marrakech,Gueliz (Arrond.),Arrazi,HIR,2025,Liste_hopitaux_2025.xlsx
+142,Marrakech-Safi,Marrakech,Ménara (Arrond.),Mhamid,HPr,2025,Liste_hopitaux_2025.xlsx
+143,Marrakech-Safi,Marrakech,Sidi Youssef Ben Ali (Arrond.),Charifa,HPr,2025,Liste_hopitaux_2025.xlsx
+144,Marrakech-Safi,Rehamena,Ben Guerir (Mun.),Benguerir,HP,2025,Liste_hopitaux_2025.xlsx
+145,Marrakech-Safi,Safi,Safi (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+146,Marrakech-Safi,Safi,Safi (Mun.),Aisha,HPr,2025,Liste_hopitaux_2025.xlsx
+147,Marrakech-Safi,Youssoufia,Youssoufia (Mun.),Lalla Hasna,HP,2025,Liste_hopitaux_2025.xlsx
+148,Drâa-Tafilalet,Errachidia,Arfoud (Mun.),Erfoud,HPr,2025,Liste_hopitaux_2025.xlsx
+149,Drâa-Tafilalet,Errachidia,Errachidia (Mun.),My Ali Cherif,HR,2025,Liste_hopitaux_2025.xlsx
+150,Drâa-Tafilalet,Errachidia,Errachidia (Mun.),Hôpital Amir Soultan Ibn Abdelaziz,HPr,2025,Liste_hopitaux_2025.xlsx
+151,Drâa-Tafilalet,Errachidia,Goulmima (Mun.),20 Aout (Goulmima),HPr,2025,Liste_hopitaux_2025.xlsx
+152,Drâa-Tafilalet,Midelt,Midelt (Mun.),Midelt,HP,2025,Liste_hopitaux_2025.xlsx
+153,Drâa-Tafilalet,Midelt,Er-rich (Mun.),HPr Rich,HPr,2025,Liste_hopitaux_2025.xlsx
+154,Drâa-Tafilalet,Ouarzazate,Ouarzazate (Mun.),Sidi Hssain Bencer,HP,2025,Liste_hopitaux_2025.xlsx
+155,Drâa-Tafilalet,Ouarzazate,Ouarzazate (Mun.),Bougafer,HP,2025,Liste_hopitaux_2025.xlsx
+156,Drâa-Tafilalet,Tinghir,Kalaat M'Gouna (Mun.),HPr Kalaat M'gouna,HPr,2025,Liste_hopitaux_2025.xlsx
+157,Drâa-Tafilalet,Tinghir,Tinghir (Mun.),Tinghir,HP,2025,Liste_hopitaux_2025.xlsx
+158,Drâa-Tafilalet,Tinghir,Boumalne Dades (Mun.),Boumalène Dades,HPr,2025,Liste_hopitaux_2025.xlsx
+159,Drâa-Tafilalet,Zagora,Zagora (Mun.),Zagora,HP,2025,Liste_hopitaux_2025.xlsx
+160,Souss-Massa,Agadir Ida Ou Tanane,Agadir (Mun.),Hassan II,HR,2025,Liste_hopitaux_2025.xlsx
+161,Souss-Massa,Agadir Ida Ou Tanane,Agadir (Mun.),C. d'Oncologie d'Agadir,CRO,2025,Liste_hopitaux_2025.xlsx
+162,Souss-Massa,Agadir Ida Ou Tanane,Agadir (Mun.),Hôpital des Spécialités,HIR,2025,Liste_hopitaux_2025.xlsx
+163,Souss-Massa,Agadir Ida Ou Tanane,Agadir (Mun.),Hôpital Mère & Enfant,HIR,2025,Liste_hopitaux_2025.xlsx
+164,Souss-Massa,Agadir Ida Ou Tanane,Agadir (Mun.),Centre d’Oncologie,HIR,2025,Liste_hopitaux_2025.xlsx
+165,Souss-Massa,Agadir Ida Ou Tanane,Agadir (Mun.),Hôpital Psychiatrique,CPU,2025,Liste_hopitaux_2025.xlsx
+166,Souss-Massa,Chtouka Ait Baha,Biougra (Mun.),Mokhtar Soussi,HP,2025,Liste_hopitaux_2025.xlsx
+167,Souss-Massa,Inezgane Ait Melloul,Inezgane (Mun.),Inezgane,HP,2025,Liste_hopitaux_2025.xlsx
+168,Souss-Massa,Taroudant,Oulad Teima (Mun.),Oulad Teima,HPr,2025,Liste_hopitaux_2025.xlsx
+169,Souss-Massa,Taroudant,Taroudannt (Mun.),Mokhtar Es-Soussi,HP,2025,Liste_hopitaux_2025.xlsx
+170,Souss-Massa,Tata,Tata (Mun.),Tata,HP,2025,Liste_hopitaux_2025.xlsx
+171,Souss-Massa,Tiznit,Tiznit (Mun.),Hassan 1er,HP,2025,Liste_hopitaux_2025.xlsx
+172,Souss-Massa,Tiznit,Tiznit (Mun.),Houmman El Fatouaki,HP,2025,Liste_hopitaux_2025.xlsx
+173,Guelmim-Oued Noun,Assa-zag,Assa (Mun.),Assa,HP,2025,Liste_hopitaux_2025.xlsx
+174,Guelmim-Oued Noun,Guelmim,Bouizakarne (Mun.),Bouizakaren,HPr,2025,Liste_hopitaux_2025.xlsx
+175,Guelmim-Oued Noun,Guelmim,Guelmim (Mun.),Guelmim,HR,2025,Liste_hopitaux_2025.xlsx
+176,Guelmim-Oued Noun,Sidi Ifni,Sidi Ifni (Mun.),Sidi Ifni,HP,2025,Liste_hopitaux_2025.xlsx
+177,Guelmim-Oued Noun,Tan Tan,Tan Tan (Mun.),Hassan II,HP,2025,Liste_hopitaux_2025.xlsx
+178,Laayoune-Sakia El Hamra,Boujdour,Boujdour (Mun.),Boujdour,HP,2025,Liste_hopitaux_2025.xlsx
+179,Laayoune-Sakia El Hamra,Es Semara,Es-semara (Mun.),Es-Smara,HP,2025,Liste_hopitaux_2025.xlsx
+180,Laayoune-Sakia El Hamra,Laayoune,Laayoune (Mun.),My Hassan Ben El Mehdi,HR,2025,Liste_hopitaux_2025.xlsx
+181,Laayoune-Sakia El Hamra,Laayoune,Laayoune (Mun.),Hassan II,HR,2025,Liste_hopitaux_2025.xlsx
+182,Laayoune-Sakia El Hamra,Laayoune,Laayoune (Mun.),Laayoune,CRO,2025,Liste_hopitaux_2025.xlsx
+183,Laayoune-Sakia El Hamra,Tarfaya,Tarfaya (Mun.),Tarfaya,HP,2025,Liste_hopitaux_2025.xlsx
+184,Eddakhla-Oued Eddahab,Oued Ed-Dahab,Dakhla (Mun.),Hassan II,HR,2025,Liste_hopitaux_2025.xlsx

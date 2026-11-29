@@ -5,8 +5,8 @@ from pathlib import Path
 # Chemins des fichiers
 BASE_DIR = Path(__file__).resolve().parents[1]
 
-INPUT_FILE = BASE_DIR / "data" / "processed" / "health_establishments_clean.csv"
-OUTPUT_FILE = BASE_DIR / "data" / "processed" / "health_establishments_tta.csv"
+INPUT_FILE = BASE_DIR / "data" / "processed" / "essp_clean.csv"
+OUTPUT_FILE = BASE_DIR / "data" / "processed" / "essp_tta.csv"
 
 # Charger le fichier national nettoyé
 df = pd.read_csv(INPUT_FILE)

@@ -14,7 +14,7 @@ OUTPUT_DIR = BASE_DIR / "data" / "processed"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-OUTPUT_FILE = OUTPUT_DIR / "health_establishments_clean.csv"
+OUTPUT_FILE = OUTPUT_DIR / "essp_clean.csv"
 
 # ==========================================
 # 2. CHARGEMENT

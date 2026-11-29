@@ -1,0 +1,25 @@
+﻿source_record_id,region,province,commune,establishment_name,category_code,data_year,source_file
+1,Tanger-Tetouan-Al Hoceima,Al Hoceima,Imzouren (Mun.),Imzouren,HPr,2025,Liste_hopitaux_2025.xlsx
+2,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+3,Tanger-Tetouan-Al Hoceima,Al Hoceima,Al Hoceima (Mun.),C. d'oncologie d'Al Hoceima,CRO,2025,Liste_hopitaux_2025.xlsx
+4,Tanger-Tetouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,Mohammed VI,HP,2025,Liste_hopitaux_2025.xlsx
+5,Tanger-Tetouan-Al Hoceima,Al Hoceima,Targuist (Mun.),Targuist,HPr,2025,Liste_hopitaux_2025.xlsx
+6,Tanger-Tetouan-Al Hoceima,Chefchaouen,Chefchaouen (Mun.),Mohamed V,HP,2025,Liste_hopitaux_2025.xlsx
+7,Tanger-Tetouan-Al Hoceima,Larache,Ksar El Kebir (Mun.),Ksar El Kebir,HPr,2025,Liste_hopitaux_2025.xlsx
+8,Tanger-Tetouan-Al Hoceima,Larache,Larache (Mun.),Lalla Meriem,HP,2025,Liste_hopitaux_2025.xlsx
+9,Tanger-Tetouan-Al Hoceima,Ouezzane,Ouezzane (Mun.),Abou Kacem Zahraoui,HP,2025,Liste_hopitaux_2025.xlsx
+10,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Assilah (Mun.),Assilah,HPr,2025,Liste_hopitaux_2025.xlsx
+11,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Mohamed V,HR,2025,Liste_hopitaux_2025.xlsx
+12,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Al Kortobi,HR,2025,Liste_hopitaux_2025.xlsx
+13,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Duc De Tovar,HR,2025,Liste_hopitaux_2025.xlsx
+14,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Al Madina (Arrond.),Centre d'oncologie,HIR,2025,Liste_hopitaux_2025.xlsx
+15,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Bni Makada (Arrond.),Mohammed Vi,HPr,2025,Liste_hopitaux_2025.xlsx
+16,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Gueznaia (Mun.),Hôpital mère enfant Mohamed VI,HIR,2025,Liste_hopitaux_2025.xlsx
+17,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Gueznaia (Mun.),Hôpital psychiatrique Mohamed VI,CPU,2025,Liste_hopitaux_2025.xlsx
+18,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Gueznaia (Mun.),Hôpital des spécialité Mohamed VI,HIR,2025,Liste_hopitaux_2025.xlsx
+19,Tanger-Tetouan-Al Hoceima,Tanger Assilah,Mghogha (Arrond.),Arrazi,HPsyR,2025,Liste_hopitaux_2025.xlsx
+20,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Hôpital.Civil,HP,2025,Liste_hopitaux_2025.xlsx
+21,Tanger-Tetouan-Al Hoceima,Tetouan,Tétouan (Mun.),Errazi,HPsyP,2025,Liste_hopitaux_2025.xlsx
+22,Tanger-Tetouan-Al Hoceima,Tetouan,Dar Bni Karrich,Ben Karrich,HP,2025,Liste_hopitaux_2025.xlsx
+23,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,Fnideq (Mun.),Hassan II,HPr,2025,Liste_hopitaux_2025.xlsx
+24,Tanger-Tetouan-Al Hoceima,Mdiq-Fnideq,M'Diq (Mun.),Mohammed VI,HP,2025,Liste_hopitaux_2025.xlsx
