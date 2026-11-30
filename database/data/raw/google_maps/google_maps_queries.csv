@@ -1,0 +1,318 @@
+site_id,query,province,commune,establishment_name,category_code,records
+0,Centre de santé Bir Anzarane Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Bir Anzarane,CSU-2,essp:1;essp:4;essp:5
+1,Centre de santé Al Harchi Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Al Harchi,CSU-1,essp:2
+2,Centre de santé Abdellah Hamou Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Abdellah Hamou,CSU-1,essp:3
+3,Laboratoire Siaap Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Laboratoire (Siaap),LSP,essp:6
+4,Centre de santé Bades Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Bades,CSU-1,essp:7
+5,Centre de santé Sidi Abid Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Sidi Abid,CSU-1,essp:8
+6,Centre de santé Thanaoui Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Thanaoui,CSU-1,essp:9
+7,Centre de santé CALABONITA Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),CALABONITA,CSU-1,essp:10
+8,Centre de santé Bni Bouayach Al Hoceima Maroc,Al Hoceima,Bni Bouayach (Mun.),Bni Bouayach,CSU-2,essp:11
+9,Centre de santé Bni Bouayach-II Al Hoceima Maroc,Al Hoceima,Bni Bouayach (Mun.),Bni Bouayach-II,CSU-1,essp:12
+10,Centre de santé Imzouren Al Hoceima Maroc,Al Hoceima,Imzouren (Mun.),Imzouren,CSU-2,essp:13
+11,Centre de santé Targuist Al Hoceima Maroc,Al Hoceima,Targuist (Mun.),Targuist,CSU-2,essp:14
+12,Centre de santé Hommane El Fatouaki Targuist Al Hoceima Maroc,Al Hoceima,Targuist (Mun.),Hommane El Fatouaki,CSU-1,essp:15
+13,Centre de santé Ajdir Azghar Al Hoceima Maroc,Al Hoceima,Ajdir (Mun.),Ajdir (Azghar),CSU-1,essp:16
+14,Centre de santé B. Gmil Mestassa Bni Gmil Al Hoceima Maroc,Al Hoceima,Bni Gmil,B. Gmil Mestassa,CSR-2,essp:17
+15,Dispensaire Ibarranen Bni Gmil Al Hoceima Maroc,Al Hoceima,Bni Gmil,Ibarranen,DR,essp:18
+16,Centre de santé Bni Gmil Maksouline Al Hoceima Maroc,Al Hoceima,Bni Gmil Maksouline,Bni Gmil Maksouline,CSR-2,essp:19
+17,Dispensaire El Hamri Omar Bni Gmil Maksouline Al Hoceima Maroc,Al Hoceima,Bni Gmil Maksouline,El Hamri Omar,DR,essp:20
+18,Centre de santé Bni Boufrah Al Hoceima Maroc,Al Hoceima,Bni Boufrah,Bni Boufrah,CSR-2,essp:21
+19,Dispensaire Agni Bni Boufrah Al Hoceima Maroc,Al Hoceima,Bni Boufrah,Agni,DR,essp:22
+20,Centre de santé Senada Al Hoceima Maroc,Al Hoceima,Senada,Senada,CSR-1,essp:23
+21,Dispensaire Toufist Senada Al Hoceima Maroc,Al Hoceima,Senada,Toufist,DR,essp:24
+22,Centre de santé Ait youssef ou Ali S.Bouafif Al Hoceima Maroc,Al Hoceima,Ait Youssef Ou Ali,Ait youssef ou Ali(S.Bouafif),CSR-1,essp:25
+23,Dispensaire Azaghar A. Youssef Ouali Ait Youssef Ou Ali Al Hoceima Maroc,Al Hoceima,Ait Youssef Ou Ali,Azaghar (A. Youssef Ouali),DR,essp:26
+24,Centre de santé Louta Al Hoceima Maroc,Al Hoceima,Louta,Louta,CSR-1,essp:27
+25,Centre de santé Arbaa Taourirt Al Hoceima Maroc,Al Hoceima,Arbaa Taourirt,Arbaa Taourirt,CSR-2,essp:28
+26,Dispensaire Ouaadia Arbaa Taourirt Al Hoceima Maroc,Al Hoceima,Arbaa Taourirt,Ouaadia,DR,essp:29
+27,Centre de santé Chakrane Al Hoceima Maroc,Al Hoceima,Chakrane,Chakrane,CSR-2,essp:30
+28,Centre de santé Tamassint Imrabten Al Hoceima Maroc,Al Hoceima,Imrabten,Tamassint,CSR-2,essp:31
+29,Centre de santé Nekkour Al Hoceima Maroc,Al Hoceima,Nekkour,Nekkour,CSR-1,essp:32
+30,Dispensaire Tazourakht Nekkour Al Hoceima Maroc,Al Hoceima,Nekkour,Tazourakht,DR,essp:33
+31,Centre de santé Tifarouine Ait Taa Al Hoceima Maroc,Al Hoceima,Tifarouine,Tifarouine (Ait Taa),CSR-2,essp:34
+32,Centre de santé Bni Ammart Al Hoceima Maroc,Al Hoceima,Bni Ammart,Bni Ammart,CSR-2,essp:35
+33,Centre de santé Sidi Bouzineb Al Hoceima Maroc,Al Hoceima,Sidi Bouzineb,Sidi Bouzineb,CSR-1,essp:36
+34,Centre de santé Bni Bchir Bab Stot Al Hoceima Maroc,Al Hoceima,Bni Bchir,Bni Bchir (Bab Stot),CSR-1,essp:37
+35,Centre de santé Sidi Boutmim Al Hoceima Maroc,Al Hoceima,Sidi Boutmim,Sidi Boutmim,CSR-1,essp:38
+36,Centre de santé Zarkat Zarkt Al Hoceima Maroc,Al Hoceima,Zarkt,Zarkat,CSR-1,essp:39
+37,Centre de santé Bni Ahmed Imougzen Admam Bni Ahmed Imoukzan Al Hoceima Maroc,Al Hoceima,Bni Ahmed Imoukzan,Bni Ahmed Imougzen (Admam),CSR-1,essp:40
+38,Centre de santé Bni Bounsar Al Hoceima Maroc,Al Hoceima,Bni Bounsar,Bni Bounsar,CSR-2,essp:41
+39,Centre de santé Issaguen Al Hoceima Maroc,Al Hoceima,Issaguen,Issaguen,CSR-2,essp:42
+40,Dispensaire Azila Issaguen Al Hoceima Maroc,Al Hoceima,Issaguen,Azila,DR,essp:43
+41,Centre de santé My Ahmed cherif Moulay Ahmed Cherif Al Hoceima Maroc,Al Hoceima,Moulay Ahmed Cherif,My Ahmed cherif,CSR-1,essp:44
+42,Centre de santé Tlet Ketama Al Hoceima Maroc,Al Hoceima,Ketama,Tlet Ketama,CSR-2,essp:45
+43,Dispensaire Tamlouguit Ketama Al Hoceima Maroc,Al Hoceima,Ketama,Tamlouguit,DR,essp:46
+44,Dispensaire Attout Ketama Al Hoceima Maroc,Al Hoceima,Ketama,Attout,DR,essp:47
+45,Centre de santé Tamsaout Al Hoceima Maroc,Al Hoceima,Tamsaout,Tamsaout,CSR-1,essp:48
+46,Centre de santé Tabarrant Bni Bouchibet Al Hoceima Maroc,Al Hoceima,Bni Bouchibet,Tabarrant,CSR-2,essp:49
+47,Centre de santé Taghzout Al Hoceima Maroc,Al Hoceima,Taghzout,Taghzout,CSR-2,essp:50
+48,Centre de santé Ikaouen Abdelghaya Souahel Al Hoceima Maroc,Al Hoceima,Abdelghaya Souahel,Ikaouen,CSR-2,essp:51
+49,Dispensaire Beni Ahmed Abdelghaya Souahel Al Hoceima Maroc,Al Hoceima,Abdelghaya Souahel,Beni Ahmed,DR,essp:52
+50,Centre de santé Bni Abdellah Bni Abdallah Al Hoceima Maroc,Al Hoceima,Bni Abdallah,Bni Abdellah,CSR-2,essp:53
+51,Dispensaire Bousalah Bni Abdallah Al Hoceima Maroc,Al Hoceima,Bni Abdallah,Bousalah,DR,essp:54
+52,Centre de santé Bni Hadifa Al Hoceima Maroc,Al Hoceima,Bni Hadifa,Bni Hadifa,CSR-2,essp:55
+53,Centre de santé S.Abdelkader Zaouiat Sidi Abdelkader Al Hoceima Maroc,Al Hoceima,Zaouiat Sidi Abdelkader,S.Abdelkader,CSR-2,essp:56
+54,Dispensaire Zaouyat Sidi Abdelkader Zaouiat Sidi Abdelkader Al Hoceima Maroc,Al Hoceima,Zaouiat Sidi Abdelkader,Zaouyat Sidi Abdelkader,DR,essp:57
+55,Centre de santé Rouadi Al Hoceima Maroc,Al Hoceima,Rouadi,Rouadi,CSR-2,essp:58
+56,Dispensaire Tawasarte Rouadi Al Hoceima Maroc,Al Hoceima,Rouadi,Tawasarte,DR,essp:59
+57,Centre de santé Ait Kamra Al Hoceima Maroc,Al Hoceima,Ait Kamra,Ait Kamra,CSR-2,essp:60
+58,Dispensaire Ait Zekri Ait Kamra Al Hoceima Maroc,Al Hoceima,Ait Kamra,Ait Zekri,DR,essp:61
+59,Centre de santé Tazaghine Ait Kamra Al Hoceima Maroc,Al Hoceima,Ait Kamra,Tazaghine,CSR-2,essp:62
+60,Centre de santé Izemmouren Al Hoceima Maroc,Al Hoceima,Izemmouren,Izemmouren,CSR-1,essp:63
+61,Centre de santé Tala Youssef Izemmouren Al Hoceima Maroc,Al Hoceima,Izemmouren,Tala Youssef,CSR-1,essp:64
+62,Centre de santé El Haouta Chefchaouen Maroc,Chefchaouen,Chefchaouen (Mun.),El Haouta,CSU-1,essp:65
+63,Centre de santé Bab El Ain Chefchaouen Maroc,Chefchaouen,Chefchaouen (Mun.),Bab El Ain,CSU-1,essp:66
+64,Centre de santé Ain El Houzi Chefchaouen Maroc,Chefchaouen,Chefchaouen (Mun.),Ain El Houzi,CSU-1,essp:67;essp:70
+65,Centre de santé Gharouzime Chefchaouen Maroc,Chefchaouen,Chefchaouen (Mun.),Gharouzime,CSU-1,essp:68
+66,Centre de référence santé reproduction Chafchaouen Chefchaouen Maroc,Chefchaouen,Chefchaouen (Mun.),Chafchaouen,CRSR,essp:69
+67,Centre de santé Tamorot Chefchaouen Maroc,Chefchaouen,Tamorot,Tamorot,CSR-2,essp:71
+68,Dispensaire Maouassif Tamorot Chefchaouen Maroc,Chefchaouen,Tamorot,Maouassif,DR,essp:72
+69,Dispensaire Hadaka Tamorot Chefchaouen Maroc,Chefchaouen,Tamorot,Hadaka,DR,essp:73
+70,Centre de santé Bab Berred Chefchaouen Maroc,Chefchaouen,Bab Berred,Bab Berred,CSR-2,essp:74
+71,Dispensaire Laanacer Bab Berred Chefchaouen Maroc,Chefchaouen,Bab Berred,Laanacer,DR,essp:75
+72,Centre de santé Iounane Chefchaouen Maroc,Chefchaouen,Iounane,Iounane,CSR-1,essp:76
+73,Dispensaire Aaloui Iounane Chefchaouen Maroc,Chefchaouen,Iounane,Aaloui,DR,essp:77
+74,Centre de santé Doukala Bni Faghloum Chefchaouen Maroc,Chefchaouen,Bni Faghloum,Doukala,CSR-2,essp:78
+75,Centre de santé Fifi Chefchaouen Maroc,Chefchaouen,Fifi,Fifi,CSR-2,essp:79
+76,Dispensaire Bni Yarzine Fifi Chefchaouen Maroc,Chefchaouen,Fifi,Bni Yarzine,DR,essp:80
+77,Centre de santé Souk Lhad Laghdir Chefchaouen Maroc,Chefchaouen,Laghdir,Souk Lhad,CSR-1,essp:81
+78,Dispensaire Aghran Kadi Laghdir Chefchaouen Maroc,Chefchaouen,Laghdir,Aghran Kadi,DR,essp:82
+79,Centre de santé Tanaqoub Chefchaouen Maroc,Chefchaouen,Tanaqoub,Tanaqoub,CSR-2,essp:83
+80,Dispensaire Zaouite S. Youssef Tanaqoub Chefchaouen Maroc,Chefchaouen,Tanaqoub,Zaouite S. Youssef,DR,essp:84
+81,Centre de santé Bab Taza Chefchaouen Maroc,Chefchaouen,Bab Taza,Bab Taza,CSR-2,essp:85
+82,Dispensaire Magou Bab Taza Chefchaouen Maroc,Chefchaouen,Bab Taza,Magou,DR,essp:86
+83,Dispensaire khezana Bab Taza Chefchaouen Maroc,Chefchaouen,Bab Taza,khezana,DR,essp:87
+84,Centre de santé Bni Darkoul Chefchaouen Maroc,Chefchaouen,Bni Darkoul,Bni Darkoul,CSR-2,essp:88
+85,Dispensaire Chrafat Bni Darkoul Chefchaouen Maroc,Chefchaouen,Bni Darkoul,Chrafat,DR,essp:89
+86,Centre de santé Barkok Bni Salah Chefchaouen Maroc,Chefchaouen,Bni Salah,Barkok,CSR-1,essp:90
+87,Centre de santé Derdara Chefchaouen Maroc,Chefchaouen,Derdara,Derdara,CSR-1,essp:91
+88,Centre de santé Mansoura Chefchaouen Maroc,Chefchaouen,Mansoura,Mansoura,CSR-1,essp:92
+89,Dispensaire Aydi Mansoura Chefchaouen Maroc,Chefchaouen,Mansoura,Aydi,DR,essp:93
+90,Centre de santé Malha Oued Malha Chefchaouen Maroc,Chefchaouen,Oued Malha,Malha,CSR-1,essp:94
+91,Centre de santé Bni Ahmed Bni Ahmed Cherqia Chefchaouen Maroc,Chefchaouen,Bni Ahmed Cherqia,Bni Ahmed,CSR-2,essp:95
+92,Centre de santé Ksibat Bni Ahmed Gharbia Chefchaouen Maroc,Chefchaouen,Bni Ahmed Gharbia,Ksibat,CSR-1,essp:96
+93,Dispensaire Bni Mizar Bni Ahmed Gharbia Chefchaouen Maroc,Chefchaouen,Bni Ahmed Gharbia,Bni Mizar,DR,essp:97
+94,Centre de santé Talambot Talambote Chefchaouen Maroc,Chefchaouen,Talambote,Talambot,CSR-2,essp:98
+95,Dispensaire Kalaa Talambote Chefchaouen Maroc,Chefchaouen,Talambote,Kalaa,DR,essp:99
+96,Centre de santé Bou Ahmed Bni Bouzra Chefchaouen Maroc,Chefchaouen,Bni Bouzra,Bou Ahmed,CSR-1,essp:100
+97,Dispensaire Anaray Bni Bouzra Chefchaouen Maroc,Chefchaouen,Bni Bouzra,Anaray,DR,essp:101
+98,Centre de santé Steha Chefchaouen Maroc,Chefchaouen,Steha,Steha,CSR-2,essp:102
+99,Centre de santé Tasift Tassift Chefchaouen Maroc,Chefchaouen,Tassift,Tasift,CSR-1,essp:103
+100,Centre de santé Kaa Assrass Tizgane Chefchaouen Maroc,Chefchaouen,Tizgane,Kaa Assrass,CSR-2,essp:104
+101,Dispensaire Targha Tizgane Chefchaouen Maroc,Chefchaouen,Tizgane,Targha,DR,essp:105
+102,Centre de santé Bni Rzine Chefchaouen Maroc,Chefchaouen,Bni Rzine,Bni Rzine,CSR-2,essp:106
+103,Dispensaire Azaghar Bni Rzine Chefchaouen Maroc,Chefchaouen,Bni Rzine,Azaghar,DR,essp:107
+104,Dispensaire Aoufas Bni Rzine Chefchaouen Maroc,Chefchaouen,Bni Rzine,Aoufas,DR,essp:108
+105,Centre de santé Bni Smih Chefchaouen Maroc,Chefchaouen,Bni Smih,Bni Smih,CSR-1,essp:109
+106,Dispensaire Boumazigh Bni Smih Chefchaouen Maroc,Chefchaouen,Bni Smih,Boumazigh,DR,essp:110
+107,Centre de santé Amtar Chefchaouen Maroc,Chefchaouen,Amtar,Amtar,CSR-1,essp:111
+108,Centre de santé Jabha M'tioua Chefchaouen Maroc,Chefchaouen,M'tioua,Jabha,CSR-2,essp:112
+109,Dispensaire Taglit M'tioua Chefchaouen Maroc,Chefchaouen,M'tioua,Taglit,DR,essp:113
+110,Centre de santé Ouaouzgane Chefchaouen Maroc,Chefchaouen,Ouaouzgane,Ouaouzgane,CSR-2,essp:114
+111,Dispensaire Aguersif Ouaouzgane Chefchaouen Maroc,Chefchaouen,Ouaouzgane,Aguersif,DR,essp:115
+112,Dispensaire Medieq Bni Selmane Chefchaouen Maroc,Chefchaouen,Bni Selmane,Medieq,DR,essp:116
+113,Centre de santé Assifane Bni Selmane Chefchaouen Maroc,Chefchaouen,Bni Selmane,Assifane,CSR-2,essp:117
+114,Dispensaire Khmis Louta Bni Selmane Chefchaouen Maroc,Chefchaouen,Bni Selmane,Khmis Louta,DR,essp:118
+115,Centre de santé Ain Lahjar Bni Mansour Chefchaouen Maroc,Chefchaouen,Bni Mansour,Ain Lahjar,CSR-2,essp:119
+116,Centre de santé Hakkama Jouamaa Fahs Anjra Maroc,Fahs-Anjra,Jouamaa,Hakkama,CSR-2,essp:120
+117,Centre de santé Ksar El Majaz Fahs Anjra Maroc,Fahs-Anjra,Ksar El Majaz,Ksar El Majaz,CSR-2,essp:121
+118,Centre de santé Taghramt Fahs Anjra Maroc,Fahs-Anjra,Taghramt,Taghramt,CSR-2,essp:122
+119,Centre de santé Khmiss Anjra Fahs Anjra Maroc,Fahs-Anjra,Anjra,Khmiss Anjra,CSR-2,essp:123
+120,Centre de santé Ksar Sghir Fahs Anjra Maroc,Fahs-Anjra,Ksar Sghir,Ksar Sghir,CSR-2,essp:124
+121,Centre de santé Malloussa Fahs Anjra Maroc,Fahs-Anjra,Malloussa,Malloussa,CSR-2,essp:125
+122,Centre de santé Nouinouich Al Bahraoyine Fahs Anjra Maroc,Fahs-Anjra,Al Bahraoyine,Nouinouich,CSR-1,essp:126
+123,Dispensaire Bni Ouassine Al Bahraoyine Fahs Anjra Maroc,Fahs-Anjra,Al Bahraoyine,Bni Ouassine,DR,essp:127
+124,Centre de référence santé reproduction Ksar El Kbir Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),Ksar El Kbir,CRSR,essp:128
+125,Centre de santé My Ali Boughaleb Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),My Ali Boughaleb,CSU-1,essp:129
+126,Centre de santé Khalkhali Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),Khalkhali,CSU-1,essp:130
+127,Centre de santé Sidi Kamel Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),Sidi Kamel,CSU-1,essp:131
+128,Centre de santé Bouchouika Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),Bouchouika,CSU-1,essp:132
+129,Centre de santé Moaskar Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),Moaskar,CSU-1,essp:133
+130,Centre de santé Oulad Hmid Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),Oulad Hmid,CSU-1,essp:134
+131,Centre de référence santé reproduction Larache Maroc,Larache,Larache (Mun.),Larache,CRSR,essp:135
+132,Centre de santé Hay El Jadid Larache Maroc,Larache,Larache (Mun.),Hay El Jadid,CSU-1,essp:136
+133,Centre de santé Kassaba Larache Maroc,Larache,Larache (Mun.),Kassaba,CSU-1,essp:137
+134,Centre de santé Hay Nador Larache Maroc,Larache,Larache (Mun.),Hay Nador,CSU-1,essp:138
+135,Centre de santé Alwafaa Larache Maroc,Larache,Larache (Mun.),Alwafaa,CSU-1,essp:139;essp:140
+136,Laboratoire Siaap Larache Maroc,Larache,Larache (Mun.),Laboratoire (Siaap),LSP,essp:141
+137,Centre de santé Laouamra Larache Maroc,Larache,Laouamra,Laouamra,CSR-2,essp:142
+138,Dispensaire Zlaoula Laouamra Larache Maroc,Larache,Laouamra,Zlaoula,DR,essp:143
+139,Centre de santé L'qolla Souk L'Qolla Larache Maroc,Larache,Souk L'Qolla,L'qolla,CSR-2,essp:144
+140,Dispensaire Souk Tlet Souk L'Qolla Larache Maroc,Larache,Souk L'Qolla,Souk Tlet,DR,essp:145
+141,Centre de santé Ksar Bjir Larache Maroc,Larache,Ksar Bjir,Ksar Bjir,CSR-1,essp:146
+142,Centre de santé Zouada Larache Maroc,Larache,Zouada,Zouada,CSR-2,essp:147
+143,Dispensaire Snadla Zouada Larache Maroc,Larache,Zouada,Snadla,DR,essp:148
+144,Centre de santé Bou-Jedyane Bou Jedyane Larache Maroc,Larache,Bou Jedyane,Bou-Jedyane,CSR-1,essp:149
+145,Centre de santé Tatoft Larache Maroc,Larache,Tatoft,Tatoft,CSR-2,essp:150
+146,Centre de santé Bni Arouss Larache Maroc,Larache,Bni Arouss,Bni Arouss,CSR-2,essp:151
+147,Centre de santé Bni Garfett Larache Maroc,Larache,Bni Garfett,Bni Garfett,CSR-2,essp:152
+148,Centre de santé Zaaroura Larache Maroc,Larache,Zaaroura,Zaaroura,CSR-1,essp:153
+149,Dispensaire Aouarmout Zaaroura Larache Maroc,Larache,Zaaroura,Aouarmout,DR,essp:154
+150,Centre de santé Ayacha Larache Maroc,Larache,Ayacha,Ayacha,CSR-1,essp:155
+151,Dispensaire Ain Kssab Ayacha Larache Maroc,Larache,Ayacha,Ain Kssab,DR,essp:156
+152,Centre de santé Tazroute Larache Maroc,Larache,Tazroute,Tazroute,CSR-2,essp:157;essp:158
+153,Centre de santé Sahel Larache Maroc,Larache,Sahel,Sahel,CSR-2,essp:159
+154,Centre de santé Rissana Chamalia Larache Maroc,Larache,Rissana Chamalia,Rissana Chamalia,CSR-2,essp:160
+155,Centre de santé Rissana Janoubia Larache Maroc,Larache,Rissana Janoubia,Rissana Janoubia,CSR-1,essp:161
+156,Centre de santé Oulad Lharti Souk Tolba Larache Maroc,Larache,Souk Tolba,Oulad Lharti,CSR-2,essp:162
+157,Dispensaire Snaija Oulad Ouchih Larache Maroc,Larache,Oulad Ouchih,Snaija,DR,essp:163
+158,Centre de santé Oulad Ouchih Larache Maroc,Larache,Oulad Ouchih,Oulad Ouchih,CSR-1,essp:164
+159,Centre de santé Souaken Larache Maroc,Larache,Souaken,Souaken,CSR-1,essp:165
+160,Centre de santé Al Massira Ouezzane Maroc,Ouezzane,Ouezzane (Mun.),Al Massira,CSU-1,essp:166
+161,Centre de santé S.Ahmed Bouhediane Ouezzane Maroc,Ouezzane,Ouezzane (Mun.),S.Ahmed Bouhediane,CSU-2,essp:167
+162,Centre de santé My Thami Ouezzane Maroc,Ouezzane,Ouezzane (Mun.),My Thami,CSU-1,essp:168
+163,Centre de santé My Abdelleh Chrif Ouezzane Maroc,Ouezzane,Ouezzane (Mun.),My Abdelleh Chrif,CSU-1,essp:169
+164,Centre de santé Bouhlal Ouezzane Maroc,Ouezzane,Ouezzane (Mun.),Bouhlal,CSU-1,essp:170
+165,Centre de santé 9 Juillet Ouezzane Maroc,Ouezzane,Ouezzane (Mun.),9 Juillet,CSU-1,essp:171
+166,Centre de santé Masmouda Ouezzane Maroc,Ouezzane,Masmouda,Masmouda,CSR-2,essp:172
+167,Dispensaire Fersiou Masmouda Ouezzane Maroc,Ouezzane,Masmouda,Fersiou,DR,essp:173
+168,Centre de santé Mzefroune Ouezzane Maroc,Ouezzane,Mzefroune,Mzefroune,CSR-1,essp:174
+169,Dispensaire Tmalous Sidi Redouane Ouezzane Maroc,Ouezzane,Sidi Redouane,Tmalous,DR,essp:175
+170,Centre de santé Sidi Redouane Ouezzane Maroc,Ouezzane,Sidi Redouane,Sidi Redouane,CSR-2,essp:176
+171,Dispensaire Zouakine Sidi Redouane Ouezzane Maroc,Ouezzane,Sidi Redouane,Zouakine,DR,essp:177
+172,Centre de santé Bni Quolla Ouezzane Maroc,Ouezzane,Bni Quolla,Bni Quolla,CSR-1,essp:178
+173,Dispensaire Rmila Bni Quolla Ouezzane Maroc,Ouezzane,Bni Quolla,Rmila,DR,essp:179
+174,Centre de santé Asjen Ouezzane Maroc,Ouezzane,Asjen,Asjen,CSR-1,essp:180
+175,Dispensaire Amezou Asjen Ouezzane Maroc,Ouezzane,Asjen,Amezou,DR,essp:181
+176,Dispensaire Zaytouna Asjen Ouezzane Maroc,Ouezzane,Asjen,Zaytouna,DR,essp:182
+177,Centre de santé Brikcha Ouezzane Maroc,Ouezzane,Brikcha,Brikcha,CSR-2,essp:183
+178,Dispensaire Jabriene Ferha Brikcha Ouezzane Maroc,Ouezzane,Brikcha,Jabriene (Ferha),DR,essp:184
+179,Centre de santé Ain Beida Ouezzane Maroc,Ouezzane,Ain Beida,Ain Beida,CSR-1,essp:185
+180,Dispensaire Bni Routen Ain Beida Ouezzane Maroc,Ouezzane,Ain Beida,Bni Routen,DR,essp:186
+181,Centre de santé Moqrissat Moqrisset Ouezzane Maroc,Ouezzane,Moqrisset,Moqrissat,CSR-2,essp:187
+182,Dispensaire Asserdoune Moqrisset Ouezzane Maroc,Ouezzane,Moqrisset,Asserdoune,DR,essp:188
+183,Centre de santé Zoumi Ouezzane Maroc,Ouezzane,Zoumi,Zoumi,CSR-2,essp:189
+184,Dispensaire Hamrya Zoumi Ouezzane Maroc,Ouezzane,Zoumi,Hamrya,DR,essp:190
+185,Dispensaire Johra Zoumi Ouezzane Maroc,Ouezzane,Zoumi,Johra,DR,essp:191
+186,Centre de santé Bouqorra Kalaat Bouqorra Ouezzane Maroc,Ouezzane,Kalaat Bouqorra,Bouqorra,CSR-2,essp:192
+187,Dispensaire Bni Kaoulech Kalaat Bouqorra Ouezzane Maroc,Ouezzane,Kalaat Bouqorra,Bni Kaoulech,DR,essp:193
+188,Centre de santé Ain Dorrij Lamjaara Ouezzane Maroc,Ouezzane,Lamjaara,Ain Dorrij,CSR-2,essp:194
+189,Dispensaire Lmghessel Lamjaara Ouezzane Maroc,Ouezzane,Lamjaara,Lmghessel,DR,essp:195
+190,Centre de santé Ouanana Ounnana Ouezzane Maroc,Ouezzane,Ounnana,Ouanana,CSR-1,essp:196
+191,Centre de santé Ouled Bder Ounnana Ouezzane Maroc,Ouezzane,Ounnana,Ouled Bder,CSR-1,essp:197
+192,Dispensaire Fraoua Ounnana Ouezzane Maroc,Ouezzane,Ounnana,Fraoua,DR,essp:198
+193,Centre de santé Sidi Ahmed Cherif Ouezzane Maroc,Ouezzane,Sidi Ahmed Cherif,Sidi Ahmed Cherif,CSR-1,essp:199
+194,Centre de santé Sidi Bousber Ouezzane Maroc,Ouezzane,Sidi Bousber,Sidi Bousber,CSR-2,essp:200
+195,Dispensaire Mesker Sidi Bousber Ouezzane Maroc,Ouezzane,Sidi Bousber,Mesker,DR,essp:201
+196,Centre de santé Teroual Ouezzane Maroc,Ouezzane,Teroual,Teroual,CSR-2,essp:202
+197,Dispensaire Lalla Aicha Teroual Ouezzane Maroc,Ouezzane,Teroual,Lalla Aicha,DR,essp:203
+198,Dispensaire Mestitef Zghira Ouezzane Maroc,Ouezzane,Zghira,Mestitef,DR,essp:204
+199,Centre de santé Zghira Ouezzane Maroc,Ouezzane,Zghira,Zghira,CSR-2,essp:205
+200,Centre de santé Merj Boutayeb Assilah Tanger Maroc,Tanger Assilah,Assilah (Mun.),Merj Boutayeb,CSU-1,essp:206
+201,Centre de santé El Marsa Assilah Tanger Maroc,Tanger Assilah,Assilah (Mun.),El Marsa,CSU-1,essp:207
+202,Centre de santé Bni Ouriaghel Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Bni Ouriaghel,CSU-1,essp:208
+203,Centre de santé Jirari Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Jirari,CSU-2,essp:209
+204,Centre de santé Bir Chifa Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Bir Chifa,CSU-1,essp:210
+205,Centre de santé Al Amal 2 Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Al Amal (2),CSU-1,essp:211
+206,Centre de santé El mers Aouma Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),El mers Aouma,CSU-1,essp:212
+207,Centre de santé Bni Touzine Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Bni Touzine,CSU-1,essp:213
+208,Centre de santé Dhar Kanfoud Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Dhar Kanfoud,CSU-1,essp:214
+209,Centre de santé Aouama Gharbia Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Aouama Gharbia,CSU-1,essp:215
+210,Centre de santé ACHENAD Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),ACHENAD,CSU-1,essp:216
+211,Centre de santé Mozart Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Mozart,CSU-1,essp:217
+212,Centre de santé Roi Fahd Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Roi Fahd,CSU-2,essp:218
+213,Centre de santé Place Des Arenes Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Place Des Arenes,CSU-1,essp:219
+214,Centre de santé Bni Makada Souani Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Bni Makada (Souani),CSU-1,essp:220
+215,Centre de santé Lkhreb Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Lkhreb,CSU-1,essp:221
+216,Laboratoire Labo. Epidemiologique Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Labo. Epidemiologique,LSP,essp:222
+217,Centre de santé Tanja Ballia Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Tanja Ballia,CSU-1,essp:223
+218,Centre de santé Mghogha Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Mghogha,CSU-1,essp:224
+219,Centre de santé Said Nouceiri Bni Makada Souani Tanger Maroc,Tanger Assilah,Souani (Arrond.),Said Nouceiri (Bni Makada),CSU-2,essp:225
+220,Centre de santé Emsallah Souani Tanger Maroc,Tanger Assilah,Souani (Arrond.),Emsallah,CSU-1,essp:226
+221,Centre de santé Hay Jadid Souani Tanger Maroc,Tanger Assilah,Souani (Arrond.),Hay Jadid,CSU-1,essp:227
+222,Centre de santé Ben Dibane Souani Tanger Maroc,Tanger Assilah,Souani (Arrond.),Ben Dibane,CSU-1,essp:228
+223,Centre de santé Branes Souani Tanger Maroc,Tanger Assilah,Souani (Arrond.),Branes,CSU-1,essp:229
+224,Centre de référence santé reproduction Centre De Reference Souani Tanger Maroc,Tanger Assilah,Souani (Arrond.),Centre De Reference,CRSR,essp:230
+225,Centre de santé Jules Cot Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Jules Cot,CSU-2,essp:231
+226,Centre de santé Dradeb Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Dradeb,CSU-2,essp:232
+227,Centre de santé Val Fleury Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Val Fleury,CSU-1,essp:233
+228,Centre de santé Mesnana Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Mesnana,CSU-1,essp:234
+229,CDTMR C. Diagnostic Tuberculose Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),C. Diagnostic Tuberculose,CDTMR,essp:235
+230,Centre de santé Gzenaya Gueznaia Tanger Maroc,Tanger Assilah,Gueznaia (Mun.),Gzenaya,CSU-2,essp:236
+231,Centre de santé Briech Aquouass Briech Tanger Maroc,Tanger Assilah,Aquouass Briech,Briech,CSR-1,essp:237
+232,Centre de santé Had Gharbia Had Al Gharbia Tanger Maroc,Tanger Assilah,Had Al Gharbia,Had Gharbia,CSR-2,essp:238
+233,Centre de santé Mejlaou Sahel Chamali Tanger Maroc,Tanger Assilah,Sahel Chamali,Mejlaou,CSR-1,essp:239
+234,Centre de santé Sidi Lyamani Tanger Maroc,Tanger Assilah,Sidi Lyamani,Sidi Lyamani,CSR-2,essp:240
+235,Centre de santé Hjar Nhal HJAR ENNHAL Tanger Maroc,Tanger Assilah,HJAR ENNHAL,Hjar Nhal,CSR-1,essp:241
+236,Centre de santé Gouaret Laaouama Tanger Maroc,Tanger Assilah,Laaouama,Gouaret,CSR-1,essp:242
+237,Centre de santé Zinate Sebt Azzinate Tanger Maroc,Tanger Assilah,Sebt Azzinate,Zinate,CSR-1,essp:243
+238,Centre de santé El Menzla Barr. El Hachef Al Manzla Tanger Maroc,Tanger Assilah,Al Manzla,El Menzla ( Barr. El Hachef),CSR-1,essp:244
+239,Centre de santé Dar Chaoui Tanger Maroc,Tanger Assilah,Dar Chaoui,Dar Chaoui,CSR-2,essp:245
+240,Centre de santé Oued Laou Tetouan Maroc,Tetouan,Oued Laou (Mun.),Oued Laou,CSU-2,essp:246
+241,Centre de santé Sidi Talha Tétouan Maroc,Tetouan,Tétouan (Mun.),Sidi Talha,CSU-1,essp:247
+242,Centre de santé Kassabah Dersa Ii Tétouan Maroc,Tetouan,Tétouan (Mun.),Kassabah (Dersa Ii),CSU-1,essp:248
+243,Centre de santé Dersa Iii Balinio Tétouan Maroc,Tetouan,Tétouan (Mun.),Dersa Iii (Balinio),CSU-1,essp:249
+244,Centre de santé Tabola Tétouan Maroc,Tetouan,Tétouan (Mun.),Tabola,CSU-1,essp:250
+245,Centre de santé Dar Morsya Tétouan Maroc,Tetouan,Tétouan (Mun.),Dar Morsya,CSU-1,essp:251
+246,Centre de santé Nakkata Tétouan Maroc,Tetouan,Tétouan (Mun.),Nakkata,CSU-1,essp:252
+247,CDTMR Tétouan Maroc,Tetouan,Tétouan (Mun.),CDTMR,CDTMR,essp:253
+248,Laboratoire Tetouan Hôpital Maroc,Tetouan,Tétouan (Mun.),Tetouan (Hôpital),LSP,essp:254
+249,Centre de santé Koratt Sebat Tétouan Maroc,Tetouan,Tétouan (Mun.),Koratt Sebat,CSU-1,essp:255
+250,Centre de santé Cite Scolaire Tétouan Maroc,Tetouan,Tétouan (Mun.),Cite Scolaire,CSU-1,essp:256
+251,Centre de santé Dersa Tétouan Maroc,Tetouan,Tétouan (Mun.),Dersa,CSU-1,essp:257
+252,Centre de santé Samsa Tétouan Maroc,Tetouan,Tétouan (Mun.),Samsa,CSU-1,essp:258
+253,Centre de santé Mallah Tétouan Maroc,Tetouan,Tétouan (Mun.),Mallah,CSU-1,essp:259
+254,Centre de santé Mhannech Tétouan Maroc,Tetouan,Tétouan (Mun.),Mhannech,CSU-1,essp:260
+255,Centre de santé My Hassan Tétouan Maroc,Tetouan,Tétouan (Mun.),My Hassan,CSU-1,essp:261
+256,Centre de santé Sidi Frij Tétouan Maroc,Tetouan,Tétouan (Mun.),Sidi Frij,CSU-1,essp:262
+257,Centre de santé Touilaa Tétouan Maroc,Tetouan,Tétouan (Mun.),Touilaa,CSU-1,essp:263
+258,Centre de santé Coelma Tétouan Maroc,Tetouan,Tétouan (Mun.),Coelma,CSU-1,essp:264
+259,Centre de santé Boujara Aviation Tétouan Maroc,Tetouan,Tétouan (Mun.),Boujara (Aviation),CSU-1,essp:265
+260,Centre de santé Bab Tout Tétouan Maroc,Tetouan,Tétouan (Mun.),Bab Tout,CSU-1,essp:266
+261,Centre de référence santé reproduction Tetouan Maroc,Tetouan,Tétouan (Mun.),Tetouan,CRSR,essp:267
+262,Centre de santé Dchar Tnine AL Kharroub Tetouan Maroc,Tetouan,AL Kharroub,Dchar Tnine,CSR-1,essp:268
+263,Centre de santé Bni Harchen Tetouan Maroc,Tetouan,Bni Harchen,Bni Harchen,CSR-1,essp:269
+264,Centre de santé Jbel Hbib Jbel Lahbib Tetouan Maroc,Tetouan,Jbel Lahbib,Jbel Hbib,CSR-2,essp:270
+265,Centre de santé Mallalienne Tetouan Maroc,Tetouan,Mallalienne,Mallalienne,CSR-1,essp:271
+266,Centre de santé Saddina Tetouan Maroc,Tetouan,Saddina,Saddina,CSR-1,essp:272
+267,Centre de santé Had Bghaghza Tetouan Maroc,Tetouan,Bghaghza,Had Bghaghza,CSR-1,essp:273
+268,Centre de santé Bni Idder Tetouan Maroc,Tetouan,Bni Idder,Bni Idder,CSR-1,essp:274
+269,Centre de santé Amzal Sahtryine Tetouan Maroc,Tetouan,Sahtryine,Amzal,CSR-1,essp:275
+270,Centre de santé Fondaq Ain Lahsan Tetouan Maroc,Tetouan,Ain Lahsan,Fondaq,CSR-1,essp:276
+271,Centre de santé Souk Kdim Tetouan Maroc,Tetouan,Souk Kdim,Souk Kdim,CSR-1,essp:277
+272,Centre de santé Azla Tetouan Maroc,Tetouan,Azla,Azla,CSR-1,essp:278
+273,Dispensaire Dar Allalou Azla Tetouan Maroc,Tetouan,Azla,Dar Allalou,DR,essp:279
+274,Centre de santé Zaitoun Beni Salah Zaitoune Tetouan Maroc,Tetouan,Zaitoune,Zaitoun (Beni Salah),CSR-1,essp:280
+275,Centre de santé Ben Karrich Dar Bni Karrich Tetouan Maroc,Tetouan,Dar Bni Karrich,Ben Karrich,CSR-2,essp:281
+276,Centre de santé Zinate Dar En-Nia Tetouan Maroc,Tetouan,Zinat,Zinate (Dar En-Nia),CSR-1,essp:282
+277,Centre de santé Bni Said Chrouda Tetouan Maroc,Tetouan,Bni Said,Bni Said (Chrouda),CSR-1,essp:283
+278,Centre de santé Tassift Amsa Zaouiat Sidi Kacem Tetouan Maroc,Tetouan,Zaouiat Sidi Kacem,Tassift (Amsa),CSR-1,essp:284
+279,Centre de santé Beni Hassan Al Hamra Tetouan Maroc,Tetouan,Al Hamra,Beni Hassan,CSR-2,essp:285
+280,Centre de santé Khazzan Laou Al Oued Tetouan Maroc,Tetouan,Al Oued,Khazzan Laou,CSR-1,essp:286
+281,Centre de santé Timizar Bni Leit Tetouan Maroc,Tetouan,Bni Leit,Timizar,CSR-1,essp:287
+282,Centre de santé Ichouchen Oulad Ali Mansour Tetouan Maroc,Tetouan,Oulad Ali Mansour,Ichouchen,CSR-1,essp:288
+283,Centre de santé Quartier Istiqlal M'Diq Mdiq Fnideq Maroc,Mdiq-Fnideq,M'Diq (Mun.),Quartier Istiqlal,CSU-1,essp:289
+284,Centre de santé El kelaa M'Diq Mdiq Fnideq Maroc,Mdiq-Fnideq,M'Diq (Mun.),El kelaa,CSU-1,essp:290
+285,Centre de santé Fnideq Mdiq Fnideq Maroc,Mdiq-Fnideq,Fnideq (Mun.),Fnideq,CSU-2,essp:291
+286,Centre de santé Al Massira Condessa Fnideq Mdiq Fnideq Maroc,Mdiq-Fnideq,Fnideq (Mun.),Al Massira (Condessa),CSU-1,essp:292
+287,Centre de référence santé reproduction Mdiq Fnideq My Rachid Maroc,Mdiq-Fnideq,Fnideq (Mun.),Mdiq Fnideq (My Rachid),CRSR,essp:293;essp:294
+288,Centre de santé Miramar Martil Mdiq Fnideq Maroc,Mdiq-Fnideq,Martil (Mun.),Miramar,CSU-1,essp:295
+289,Centre de santé Ahrik Martil Mdiq Fnideq Maroc,Mdiq-Fnideq,Martil (Mun.),Ahrik,CSU-1,essp:296
+290,Centre de santé Diza Martil Mdiq Fnideq Maroc,Mdiq-Fnideq,Martil (Mun.),Diza,CSU-1,essp:297
+291,Centre de santé Belyounech Mdiq Fnideq Maroc,Mdiq-Fnideq,Belyounech,Belyounech,CSR-1,essp:298
+292,Centre de santé Allyine Allyene Mdiq Fnideq Maroc,Mdiq-Fnideq,Allyene,Allyine,CSR-1,essp:299
+293,Hôpital Imzouren Al Hoceima Maroc,Al Hoceima,Imzouren (Mun.),Imzouren,HPr,hospitals:1
+294,Hôpital Mohamed V Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),Mohamed V,HP,hospitals:2
+295,C. d'oncologie d'Al Hoceima Maroc,Al Hoceima,Al Hoceima (Mun.),C. d'oncologie d'Al Hoceima,CRO,hospitals:3
+296,Hôpital Mohammed VI Ait Youssef Ou Ali Al Hoceima Maroc,Al Hoceima,Ait Youssef Ou Ali,Mohammed VI,HP,hospitals:4
+297,Hôpital Targuist Al Hoceima Maroc,Al Hoceima,Targuist (Mun.),Targuist,HPr,hospitals:5
+298,Hôpital Mohamed V Chefchaouen Maroc,Chefchaouen,Chefchaouen (Mun.),Mohamed V,HP,hospitals:6
+299,Hôpital Ksar El Kebir Larache Maroc,Larache,Ksar El Kebir (Mun.),Ksar El Kebir,HPr,hospitals:7
+300,Hôpital Lalla Meriem Larache Maroc,Larache,Larache (Mun.),Lalla Meriem,HP,hospitals:8
+301,Hôpital Abou Kacem Zahraoui Ouezzane Maroc,Ouezzane,Ouezzane (Mun.),Abou Kacem Zahraoui,HP,hospitals:9
+302,Hôpital Assilah Tanger Maroc,Tanger Assilah,Assilah (Mun.),Assilah,HPr,hospitals:10
+303,Hôpital Mohamed V Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Mohamed V,HR,hospitals:11
+304,Hôpital Al Kortobi Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Al Kortobi,HR,hospitals:12
+305,Hôpital Duc De Tovar Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Duc De Tovar,HR,hospitals:13
+306,Centre d'oncologie Al Madina Tanger Maroc,Tanger Assilah,Al Madina (Arrond.),Centre d'oncologie,HIR,hospitals:14
+307,Hôpital Mohammed Vi Bni Makada Tanger Maroc,Tanger Assilah,Bni Makada (Arrond.),Mohammed Vi,HPr,hospitals:15
+308,Hôpital mère enfant Mohamed VI Gueznaia Tanger Maroc,Tanger Assilah,Gueznaia (Mun.),Hôpital mère enfant Mohamed VI,HIR,hospitals:16
+309,Hôpital psychiatrique Mohamed VI Gueznaia Tanger Maroc,Tanger Assilah,Gueznaia (Mun.),Hôpital psychiatrique Mohamed VI,CPU,hospitals:17
+310,Hôpital des spécialité Mohamed VI Gueznaia Tanger Maroc,Tanger Assilah,Gueznaia (Mun.),Hôpital des spécialité Mohamed VI,HIR,hospitals:18
+311,Hôpital Arrazi Mghogha Tanger Maroc,Tanger Assilah,Mghogha (Arrond.),Arrazi,HPsyR,hospitals:19
+312,Hôpital.Civil Tétouan Maroc,Tetouan,Tétouan (Mun.),Hôpital.Civil,HP,hospitals:20
+313,Hôpital Errazi Tétouan Maroc,Tetouan,Tétouan (Mun.),Errazi,HPsyP,hospitals:21
+314,Hôpital Ben Karrich Dar Bni Karrich Tetouan Maroc,Tetouan,Dar Bni Karrich,Ben Karrich,HP,hospitals:22
+315,Hôpital Hassan II Fnideq Mdiq Fnideq Maroc,Mdiq-Fnideq,Fnideq (Mun.),Hassan II,HPr,hospitals:23
+316,Hôpital Mohammed VI M'Diq Mdiq Fnideq Maroc,Mdiq-Fnideq,M'Diq (Mun.),Mohammed VI,HP,hospitals:24

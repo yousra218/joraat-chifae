@@ -1,0 +1,151 @@
+dataset,source_record_id,latitude,longitude,geo_precision,geo_confidence,geo_match_name,note
+essp,2,35.247390,-3.932230,etablissement,haute,Centre de santé al harchi,Google Maps
+essp,3,35.240810,-3.931500,etablissement,haute,Centre de Santé Urbain Abdallah Hammou,Google Maps
+essp,14,34.936340,-4.313410,etablissement,moyenne,Petit hôpital de Targuist,Google Maps - nom d'hôpital pour un centre de santé
+essp,16,35.195960,-3.894740,etablissement,haute,Centre de santé ajdir,Google Maps
+essp,19,35.003840,-4.460910,localite,faible,Bni Gmil Maksouline,Google Maps - position de la localité
+essp,21,35.099530,-4.309610,etablissement,moyenne,Centre de santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,22,35.018980,-4.309000,localite,faible,Agni Beni Boufrah,Google Maps - position de la localité
+essp,25,35.167360,-3.857900,localite,faible,Ctre Ait Youssef Ou Ali,Google Maps - position de la localité
+essp,28,34.931760,-3.832450,localite,faible,Arbiaa Taourirt,Google Maps - position de la localité
+essp,30,34.952990,-3.999160,etablissement,moyenne,CSR2 CHAKRANE AVEC MAISON D',Google Maps
+essp,31,35.075910,-3.962840,etablissement,faible,Centre de Santé avec Maison,"Google Maps - premier résultat de liste, nom générique"
+essp,32,35.065200,-3.828560,etablissement,haute,Ctre de Santé Nekour,Google Maps
+essp,33,35.108980,-3.848570,etablissement,faible,Dispensaire مركز صحي,"Google Maps - premier résultat de liste, nom générique"
+essp,34,35.014240,-3.918050,etablissement,moyenne,Centre de santé avec maison,"Google Maps - nom générique ou arabe, à vérifier"
+essp,35,34.811530,-4.156380,etablissement,moyenne,Centre de Santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,38,34.946160,-4.297430,etablissement,haute,sidi boutmim,Google Maps
+essp,39,34.910250,-4.307440,etablissement,haute,Centre de santé rurale Zerkat,Google Maps
+essp,41,34.843620,-4.422710,etablissement,moyenne,CSR BNI BOUNSAR,Google Maps
+essp,42,34.914540,-4.575320,etablissement,moyenne,Centre de Santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,43,34.926420,-4.559120,localite,faible,Azila,Google Maps - position de la localité
+essp,44,34.940520,-4.461590,localite,faible,Moulay Ahmed Cherif,Google Maps - position de la localité
+essp,45,34.877100,-4.620540,etablissement,haute,Centre de santé tlat ketama,Google Maps
+essp,47,34.875520,-4.620500,localite,faible,Attout,Google Maps - position de la localité
+essp,48,34.937180,-4.781540,etablissement,faible,Centre de santé 2eme niveau,"Google Maps - premier résultat de liste, nom générique"
+essp,49,34.725160,-4.512130,localite,faible,Tabarrant,Google Maps - position de la localité
+essp,51,34.752630,-4.657370,localite,faible,Centre ikaouen,Google Maps - position de la localité
+essp,53,35.057330,-4.073380,localite,faible,Ctre Commune Beni Abdellah,Google Maps - position de la localité
+essp,55,35.022400,-4.142140,localite,faible,Bni Hadifa,Google Maps - position de la localité
+essp,61,35.107340,-4.043170,localite,faible,Ait zekri,Google Maps - position de la localité
+essp,63,35.184240,-3.991980,etablissement,faible,المركز الإستشفائي إزمورن,"Google Maps - premier résultat de liste, nom générique"
+essp,64,35.230560,-3.975060,etablissement,haute,CENTRE DE SANTÉ TALA YOUSSEF,Google Maps
+essp,65,35.169360,-5.262470,etablissement,haute,"Centre De Sante Urban, El Haouta",Google Maps
+essp,66,35.167450,-5.265550,etablissement,haute,المركز الصحي الحضري باب العين (CSU Bab El Ain),Google Maps
+essp,67,35.179320,-5.279580,etablissement,moyenne,Centre Santé Ain Hawzi,Google Maps
+essp,70,35.179320,-5.279580,etablissement,moyenne,Centre Santé Ain Hawzi,Google Maps
+essp,72,34.941570,-4.709300,etablissement,haute,Dispensaire rural Maouassif,Google Maps
+essp,73,34.857690,-4.844630,etablissement,haute,Dispensaire rural hadaka,Google Maps
+essp,74,34.998360,-4.890970,localite,faible,Bab Berred,Google Maps - position de la localité
+essp,82,35.018600,-5.321990,etablissement,haute,Dispensaire Aghran Kadi,Google Maps
+essp,85,35.063220,-5.197210,etablissement,moyenne,CENTRE DE SANTE,"Google Maps - nom générique ou arabe, à vérifier"
+essp,91,35.109830,-5.287470,etablissement,moyenne,المركز الصحي دردارة (Centre de santé Derdara),Google Maps
+essp,94,34.920510,-5.046860,localite,faible,Ctre Commune Oued Malha,Google Maps - position de la localité
+essp,96,34.816510,-5.109910,etablissement,haute,Centre de santé KSSIBAT,Google Maps
+essp,97,34.816560,-5.141450,etablissement,moyenne,Dispensaire rural bni mizar,Google Maps
+essp,106,35.008980,-4.726460,localite,faible,Ctre Commune Beni Rzine,Google Maps - position de la localité
+essp,109,35.138130,-4.708840,etablissement,haute,Centre de santé rural beni smih,Google Maps
+essp,114,35.019980,-4.518290,localite,faible,Ctre Commune Ouaouzgane,Google Maps - position de la localité
+essp,117,35.113850,-4.968050,etablissement,moyenne,المركز الصحي القروي اسيفان (CSR Assifane),Google Maps
+essp,120,35.656980,-5.690910,etablissement,moyenne,Centre de Santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,124,35.827930,-5.563420,etablissement,moyenne,Centre de santé Ksar Sghir,Google Maps
+essp,129,35.001660,-5.909400,etablissement,haute,Centre de Santé Urbain Moulay Ali Boughaleb,Google Maps
+essp,131,34.990300,-5.905900,etablissement,haute,Centre de Santé Urbain Sidi El Kamel,Google Maps
+essp,132,34.997380,-5.890970,etablissement,moyenne,المركز الصحي الحضري بوشويكة (CSU Bouchouika),Google Maps
+essp,133,35.001730,-5.899950,etablissement,haute,المركز الصحي المعسكر (Centre de santé Moaskar),Google Maps
+essp,136,35.183480,-6.156980,etablissement,haute,Centre de Santé Urbain Hay El jadid,Google Maps
+essp,137,35.196390,-6.148850,etablissement,haute,Centre de santé kassaba,Google Maps
+essp,138,35.191940,-6.161700,etablissement,haute,Centre de Santé Urbain Hay Nador,Google Maps
+essp,142,35.066530,-6.093650,etablissement,haute,CENTRE DE SANTÉ LAOUAMRA,Google Maps
+essp,143,35.022390,-6.178070,etablissement,moyenne,CENTRE DE SANTÉ ZLAOULA,Google Maps
+essp,144,35.070040,-5.570260,localite,faible,Souk L'quolla,Google Maps - position de la localité
+essp,146,34.978160,-5.882820,etablissement,faible,Dispensaire (مستوصف),"Google Maps - premier résultat de liste, nom générique"
+essp,147,35.056310,-6.013140,localite,faible,Zouada,Google Maps - position de la localité
+essp,148,35.006570,-5.966660,localite,faible,Snadla,Google Maps - position de la localité
+essp,149,35.116680,-5.775410,localite,faible,Boujadiane,Google Maps - position de la localité
+essp,150,35.034800,-5.772020,etablissement,haute,المركز الصحي تطفت (Centre de santé Tatoft),Google Maps
+essp,151,35.305310,-5.628710,etablissement,haute,Maison d'accouchement BNI AROUS,Google Maps
+essp,152,35.258250,-5.830430,etablissement,haute,Centre Médical Bni Gorfett,Google Maps
+essp,153,35.214550,-5.661690,localite,faible,Zaaroura,Google Maps - position de la localité
+essp,156,35.367000,-5.769480,etablissement,haute,Centre de Santé Rural Aïn Aksab,Google Maps
+essp,160,35.222140,-5.949160,localite,faible,Rissana Chamalia,Google Maps - position de la localité
+essp,161,35.172030,-5.976170,localite,faible,Rissana Janoubia,Google Maps - position de la localité
+essp,164,35.045050,-5.938330,etablissement,moyenne,Centre de santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,166,34.797530,-5.578830,etablissement,moyenne,المركز الصحي الحضري المسيرة (CSU Al Massira),Google Maps
+essp,167,34.801610,-5.592660,etablissement,faible,Centre santé,"Google Maps - premier résultat de liste, nom générique"
+essp,171,34.801780,-5.576690,etablissement,haute,Centre de Santé Urbain 9 Juillet,Google Maps
+essp,172,34.785360,-5.709520,etablissement,moyenne,Centre santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,174,34.836810,-5.750530,etablissement,moyenne,Centre de santé de la Commune Mzefroun,Google Maps
+essp,177,34.702940,-5.403920,etablissement,haute,DR Zouakine المستوصف القروي الزواقين,Google Maps
+essp,182,34.928030,-5.659040,etablissement,moyenne,Dispensaire rural Al-Zaytouna,Google Maps - trouvé via une autre recherche
+essp,183,34.964370,-5.565020,etablissement,moyenne,مستوصف مركز ابريكشة (Dispensaire Brikcha),Google Maps
+essp,185,34.987570,-5.527940,etablissement,moyenne,Centre de Santé Rural Aïn Beida,Google Maps
+essp,187,34.924300,-5.348970,etablissement,moyenne,CSCA MOKRISSET,Google Maps
+essp,188,34.908720,-5.252420,localite,faible,Asserdoune mokrisset,Google Maps - position de la localité
+essp,200,34.561840,-5.362760,etablissement,moyenne,مستشفى سيدي بوصبر (Hôpital Sidi Bousber),Google Maps - nom d'hôpital pour un centre de santé
+essp,202,34.674800,-5.272190,etablissement,haute,Centre de Santé Teroual,Google Maps
+essp,203,34.712110,-5.245050,etablissement,haute,Centre de santé Lalla Aicha,Google Maps
+essp,205,34.646890,-5.191120,etablissement,haute,centre de santé ZGHIRA,Google Maps
+essp,212,35.725770,-5.803730,etablissement,haute,Centre de Santé Aouama,Google Maps
+essp,213,35.735480,-5.843770,etablissement,haute,Centre de Santé Bni Touzine,Google Maps
+essp,214,35.729080,-5.813610,etablissement,haute,Centre de santé Dhar Kanfoud,Google Maps
+essp,217,35.772060,-5.797110,etablissement,haute,Centre de Santé Mozart,Google Maps
+essp,219,35.755170,-5.796500,etablissement,haute,Centre de santé Place Des Arènes,Google Maps
+essp,220,35.757590,-5.810270,etablissement,moyenne,Centre de Santé Beni Makada,Google Maps
+essp,225,35.770510,-5.814580,etablissement,haute,Centre de Santé Said Noussairi,Google Maps
+essp,227,35.765450,-5.826610,etablissement,haute,Centre de Santé Al Hay Al Jadid,Google Maps
+essp,228,35.759190,-5.816780,etablissement,haute,Centre de Santé Ben Dibane,Google Maps
+essp,229,35.758520,-5.834600,etablissement,haute,Centre de Santé Urbain Branes,Google Maps
+essp,230,35.770750,-5.818160,etablissement,haute,Centre de Référence de Santé Reproductive,Google Maps
+essp,231,35.783340,-5.813370,etablissement,haute,Centre De Santé Jules Cot,Google Maps
+essp,232,35.787270,-5.834380,etablissement,haute,Centre de Santé Urbain Dradeb,Google Maps
+essp,233,35.773230,-5.832940,etablissement,haute,centre de santé VAL FLEURI(Mestarkhouch),Google Maps
+essp,234,35.753890,-5.854630,etablissement,moyenne,Centre de Santé Urbain Mesnana,Google Maps
+essp,235,35.784800,-5.816550,etablissement,haute,Centre de Diagnostic de la tuberculose e,Google Maps
+essp,236,35.707440,-5.903040,etablissement,haute,Centre Médical de proximité Gzennaya,Google Maps
+essp,237,35.552040,-5.996200,etablissement,moyenne,Centre de Santé Rural de Briech,Google Maps
+essp,238,35.515620,-5.930890,etablissement,moyenne,المركز الصحي حد الغربية (Centre de santé Had Gharbia),Google Maps
+essp,246,35.448500,-5.091160,etablissement,moyenne,Centre de santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,247,35.573240,-5.384150,etablissement,haute,Centre de Santé Urbain sidi talha,Google Maps
+essp,248,35.575620,-5.371990,etablissement,haute,Centre de santé AL KASABA,Google Maps
+essp,249,35.576900,-5.386280,etablissement,moyenne,Centre de santé derssa 3,Google Maps - trouvé via une autre recherche
+essp,250,35.567930,-5.400580,etablissement,moyenne,Hôpital Taboula,Google Maps - nom d'hôpital pour un centre de santé
+essp,251,35.589910,-5.366780,localite,faible,Dar morsya,Google Maps - position de la localité
+essp,252,35.571680,-5.416020,etablissement,haute,Centre de Santé Urbain Nakkata,Google Maps
+essp,258,35.574790,-5.396510,etablissement,moyenne,Hôpital Samsa,Google Maps - nom d'hôpital pour un centre de santé
+essp,261,35.576720,-5.357030,etablissement,haute,Centre de santé urbain Moulay El Hassan,Google Maps
+essp,263,35.580980,-5.362490,etablissement,haute,Centre de Santé Urbain Touilaa,Google Maps
+essp,265,35.590110,-5.351790,etablissement,moyenne,Centre de Santé Urbain Boujarah,Google Maps
+essp,266,35.571220,-5.372530,etablissement,haute,Centre de santé urbain - Bab Tout,Google Maps
+essp,268,35.767560,-5.794350,etablissement,moyenne,Ctre de Santé Charf,Google Maps - trouvé via une autre recherche
+essp,277,35.616640,-5.501460,etablissement,moyenne,Centre de Santé,"Google Maps - nom générique ou arabe, à vérifier"
+essp,278,35.553320,-5.247630,etablissement,haute,Centre De Santé Azla,Google Maps
+essp,284,35.526160,-5.228000,localite,faible,Zaouiat sidi Kacem amsa,Google Maps - position de la localité
+essp,290,35.680940,-5.329840,etablissement,moyenne,المركز الصحي القلعة (Centre de santé El Kelaa),Google Maps - trouvé via une autre recherche
+essp,292,35.839970,-5.361330,etablissement,haute,Centre sante el massira,Google Maps
+essp,293,35.770750,-5.818160,etablissement,haute,Centre de Référence de Santé Reproductive,Google Maps
+essp,294,35.770750,-5.818160,etablissement,haute,Centre de Référence de Santé Reproductive,Google Maps
+essp,298,35.909430,-5.386990,etablissement,haute,Centre Sante belyounech,Google Maps
+hospitals,1,35.152340,-3.857040,etablissement,haute,Hôpital de proximité d'Imzouren,Google Maps
+hospitals,2,35.238890,-3.938610,etablissement,haute,Hôpital Mohamed V,Google Maps
+hospitals,3,35.237390,-3.928320,etablissement,haute,Ctre d'oncologie,Google Maps
+hospitals,4,35.196000,-3.887000,etablissement,moyenne,Centre Hospitalier Provincial Mohammed VI Al Hoceïma,Google Maps
+hospitals,5,34.943850,-4.314740,etablissement,moyenne,مستشفى القرب تارجيست (Hôpital de proximité Targuist),Google Maps
+hospitals,6,35.168600,-5.270890,etablissement,haute,Hôpital Mohamed V,Google Maps
+hospitals,7,35.005640,-5.929900,etablissement,moyenne,Hôpital Ksar El Kebir,Google Maps
+hospitals,8,35.185760,-6.156840,etablissement,haute,Hôpital Lalla Meriem,Google Maps
+hospitals,9,34.799210,-5.588540,etablissement,haute,Hôpital Abou El Kacem Zahraoui Ouazzane,Google Maps
+hospitals,10,35.464800,-6.026980,etablissement,faible,Hôpital,"Google Maps - premier résultat de liste, nom générique"
+hospitals,11,35.778180,-5.827970,etablissement,moyenne,Hôpital Mohammed V,Google Maps
+hospitals,12,35.789850,-5.818410,etablissement,haute,Hôpital El Kortobi,Google Maps
+hospitals,13,35.778890,-5.829040,etablissement,haute,Hopital Duc de Tovar,Google Maps
+hospitals,15,35.751200,-5.828490,etablissement,haute,Hôpital Mohammed VI,Google Maps
+hospitals,16,35.683883,-5.926266,etablissement,moyenne,CHU Tanger (campus),Google Maps - même campus CHU que les autres hôpitaux Mohammed VI de Gueznaia
+hospitals,17,35.683883,-5.926266,etablissement,moyenne,CHU Tanger (campus),Google Maps - même campus CHU que les autres hôpitaux Mohammed VI de Gueznaia
+hospitals,18,35.683883,-5.926266,etablissement,moyenne,CHU Tanger (campus),Google Maps - même campus CHU que les autres hôpitaux Mohammed VI de Gueznaia
+hospitals,19,35.757930,-5.810800,etablissement,haute,HOPITAL ARRAZI,Google Maps
+hospitals,20,35.573290,-5.355730,etablissement,haute,Hôpital Provincial de Tétouan Saniat Rmel (Hôpital Civil),Google Maps
+hospitals,21,35.575650,-5.377840,etablissement,moyenne,Hopital Psychiatrie (Tétouan),"Google Maps - hôpital psychiatrique de Tétouan, nom Errazi non affiché"
+hospitals,22,35.510240,-5.423390,etablissement,haute,Hopital Ben Karrich,Google Maps
+hospitals,23,35.844720,-5.366000,etablissement,haute,Hopital Hassan II,Google Maps
+hospitals,24,35.692250,-5.329640,etablissement,haute,Hopital Mohammed VI,Google Maps

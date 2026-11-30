@@ -1,0 +1,1850 @@
+{
+ "fetched_at": "2026-11-30T12:40:24+00:00",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL - © contributeurs OpenStreetMap",
+ "bbox": [
+  34.45,
+  -6.4,
+  35.98,
+  -3.55
+ ],
+ "query": "[out:json][timeout:180];\n(\n  nwr[\"amenity\"~\"^(hospital|clinic|doctors)$\"](34.45,-6.4,35.98,-3.55);\n  nwr[\"healthcare\"~\"^(hospital|clinic|centre|doctor|laboratory|rehabilitation)$\"](34.45,-6.4,35.98,-3.55);\n);\nout center tags;",
+ "osm_base": "2026-11-30T13:38:21Z",
+ "elements": [
+  {
+   "type": "node",
+   "id": 1290967708,
+   "lat": 34.878777,
+   "lon": -6.2811909,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Centre de Santé Communal Moulay Bousselham"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1596542299,
+   "lat": 35.5867664,
+   "lon": -5.3469081,
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Clinique Rif"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1786951782,
+   "lat": 34.6695404,
+   "lon": -4.6212783,
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Clinique Khlalfa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2193213076,
+   "lat": 35.5723502,
+   "lon": -5.3877507,
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Av. Moussa Ibn Noussair",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Espagnol"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3105612829,
+   "lat": 35.167467,
+   "lon": -5.2654636,
+   "tags": {
+    "addr:city": "Chefchaouen",
+    "addr:street": "5P8M+XQP",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Centre de santé Bab El Ain",
+    "phone": "+212 6 18 71 80 38"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3153555148,
+   "lat": 35.1688177,
+   "lon": -5.2717462,
+   "tags": {
+    "addr:city": "Chefchaouen",
+    "addr:street": "Av. Moulay Abdelsalam",
+    "amenity": "clinic",
+    "fax": "+212 5 39 88 22 47",
+    "healthcare": "clinic",
+    "name": "Croissant Rouge الهلال الأحمر"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3168405186,
+   "lat": 35.1691664,
+   "lon": -5.2627321,
+   "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Centre de santé Al Haouta"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3195514325,
+   "lat": 35.1690506,
+   "lon": -5.2703159,
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Mohammed V",
+    "phone": "+212 5 39 98 62 28"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3770569363,
+   "lat": 35.1663187,
+   "lon": -5.2647816,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Dr Amina Bissoufa",
+    "name:fr": "Dr Amina Bissoufa",
+    "phone": "+212 5 39 98 83 83"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3770569367,
+   "lat": 35.1666113,
+   "lon": -5.2651097,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Dr Faouzi Cherradi",
+    "name:fr": "Dr Faouzi Cherradi",
+    "phone": "+212 5 39 98 87 80"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3773518937,
+   "lat": 35.1678333,
+   "lon": -5.2689217,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Dr Khaddidi Abdelmjid",
+    "name:fr": "Dr Khaddidi Abdelmjid",
+    "phone": "+212 6 61 18 63 77"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3795380378,
+   "lat": 35.1704728,
+   "lon": -5.2689025,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Dr Karim Akaaboune",
+    "name:fr": "Dr Karim Akaaboune",
+    "phone": "+212 5 39 98 81 92"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3834127864,
+   "lat": 35.1791344,
+   "lon": -5.2795286,
+   "tags": {
+    "addr:city": "Chefchaouen",
+    "addr:street": "Av. Dakhla",
+    "amenity": "clinic",
+    "fax": "+212 5 39 98 96 96",
+    "healthcare": "clinic",
+    "name": "Centre de santé Ain el Haouzi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3834218455,
+   "lat": 35.1545119,
+   "lon": -5.2757137,
+   "tags": {
+    "addr:city": "Chefchaouen",
+    "addr:street": "à proximité du bâtiment public de Maison Citoyenne",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Centre de santé Dhar Ben Ayed"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4694004827,
+   "lat": 35.7459656,
+   "lon": -5.82498,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Centre de Santé Bni Ouriaghel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5003898221,
+   "lat": 35.7805678,
+   "lon": -5.812649,
+   "tags": {
+    "addr:housenumber": "2",
+    "addr:postcode": "90000",
+    "addr:street": "Avenue du Prince Héritier",
+    "amenity": "doctors",
+    "email": "cabinet.drelalaoui@gmail.com",
+    "healthcare": "doctor",
+    "name": "Dr. El Alaoui",
+    "note:ar": "عيادة امراض الغدد و السكري",
+    "opening_hours": "Mo-Fr 09:00-16:00; Sa 09:00-14:00",
+    "phone": "+212 539323030"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5575040515,
+   "lat": 35.7762857,
+   "lon": -5.8140609,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Avenue de Fes",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Arrazi Radiologie"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5577523880,
+   "lat": 35.7734271,
+   "lon": -5.8098306,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Avenue de la Marche Verte",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Centre De Biologic Medicale"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5579470642,
+   "lat": 35.7702061,
+   "lon": -5.8292144,
+   "tags": {
+    "addr:street": "Avenue D'Anfa",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Cabinet Medical",
+    "source": "KaartGroundSurvey2018"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5593628783,
+   "lat": 35.7820882,
+   "lon": -5.8220505,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue Ibn Zaidoun",
+    "amenity": "clinic",
+    "fax": "+212 5 39 93 31 73",
+    "healthcare": "clinic",
+    "name": "Clinique Aoufi",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5605589178,
+   "lat": 35.7473193,
+   "lon": -5.8390676,
+   "tags": {
+    "addr:street": "Rue Guinee Bissaou",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Cabinet Medical",
+    "source": "KaartGroundSurvey2018"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5605589370,
+   "lat": 35.7444737,
+   "lon": -5.8327526,
+   "tags": {
+    "addr:street": "Boulevard Royaume d'Arabie Saoudite",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Laboratoire Aoufi d'Analyses Médicales",
+    "source": "KaartGroundSurvey2018"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5609842841,
+   "lat": 35.7332326,
+   "lon": -5.8819663,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Médecin",
+    "source": "KaartGroundSurvey2018"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7374752360,
+   "lat": 35.8877524,
+   "lon": -5.3150599,
+   "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clínica Jaudanes",
+    "phone": "+34 956511715",
+    "website": "https://clinicajaudenes.blogspot.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7374757009,
+   "lat": 35.889142,
+   "lon": -5.3082331,
+   "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clinica Septem",
+    "phone": "+34 856 201 446",
+    "website": "http://rusadirmedical.com/clinica-septem/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7382868502,
+   "lat": 35.8883156,
+   "lon": -5.3085288,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Clínica Laservisión Ceuta",
+    "phone": "+34 956 511 176"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8377190516,
+   "lat": 35.1957408,
+   "lon": -3.8875079,
+   "tags": {
+    "addr:city": "Al Hoceima",
+    "addr:street": "La Rocade Méditerranéenne الطريق الساحلية المتوسطية",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre Hospitalier Provincial Mohammed VI",
+    "operator": "Ministère de la Santé",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8572612458,
+   "lat": 35.5712692,
+   "lon": -5.3850274,
+   "tags": {
+    "amenity": "doctors",
+    "contact:facebook": "https://www.facebook.com/Dr.CHAOUIAlae/",
+    "healthcare": "doctor",
+    "healthcare:speciality": "cardiology",
+    "name": "Cabinet de Cardiologie Dr. Chaoui Alae",
+    "opening_hours": "Mo-Fr 10:00-17:00",
+    "phone": "+212 5 39 70 28 83; +212 6 43 87 01 28",
+    "website": "https://dr-chaoui-alae.business.site"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9886764617,
+   "lat": 35.5712797,
+   "lon": -5.3727617,
+   "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "المركز الطبي",
+    "name:fr": "Centre médical"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10293916500,
+   "lat": 34.6321673,
+   "lon": -4.9140958,
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10558675910,
+   "lat": 35.6842694,
+   "lon": -5.926075,
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10920276384,
+   "lat": 35.1455755,
+   "lon": -3.8525583,
+   "tags": {
+    "addr:city": "Al Hoceima",
+    "addr:street": "Imzouren",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Health Center Imzouren"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11283164353,
+   "lat": 35.5695825,
+   "lon": -5.3762433,
+   "tags": {
+    "healthcare": "laboratory",
+    "name": "El Razi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11284153030,
+   "lat": 35.5692437,
+   "lon": -5.3736042,
+   "tags": {
+    "healthcare": "laboratory",
+    "name": "Laboratoire"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11291276254,
+   "lat": 35.9094419,
+   "lon": -5.3870208,
+   "tags": {
+    "addr:city": "Belyounech",
+    "addr:street": "WJ57+Q6",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Centre de Santé Rural Belyounech"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12140292510,
+   "lat": 35.7725658,
+   "lon": -5.7700796,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:housenumber": "25/26",
+    "addr:postcode": "90000",
+    "addr:street": "malabata mall",
+    "healthcare": "laboratory",
+    "healthcare:speciality": "general;biology;blood_check",
+    "image": "https://lh5.googleusercontent.com/p/AF1QipMBXabVL3DE-g5b42PRVGyKlw7cSLn3XlO0PUt0=w408-h306-k-no",
+    "name": "Laboratoire d'Analyses Médicales",
+    "opening_hours": "Mo-Sa 07:30-19:00",
+    "phone": "+212 5 39 30 46 16",
+    "ref": "N 25/26"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12729460358,
+   "lat": 35.7757254,
+   "lon": -5.8046245,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:housenumber": "Residence Zainab, num 8",
+    "addr:street": "Place des Nations ساحة الأمم",
+    "amenity": "hospital",
+    "fax": "+212 6 66 06 16 66",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dentist;orthodontics;dental_oral_maxillo_facial_surgery;clinic",
+    "level": "0",
+    "name": "APEX Dental Clinic"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815056754,
+   "lat": 35.1857703,
+   "lon": -6.1568307,
+   "tags": {
+    "addr:city": "Larache",
+    "addr:street": "Rue Moulay Mohammed Ben Abdallah",
+    "amenity": "hospital",
+    "fax": "0567890734",
+    "healthcare": "hospital",
+    "healthcare:speciality": "général",
+    "name": "Hôpital Princesse Lalla Meriem",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815139758,
+   "lat": 35.1806608,
+   "lon": -6.1463313,
+   "tags": {
+    "addr:city": "Larache",
+    "addr:street": "Avenue Mehdi Ibn Toumert, Larache, Maroc",
+    "amenity": "hospital",
+    "fax": "+212 5 39 50 04 03",
+    "healthcare": "hospital",
+    "name": "Polyclinique Lixus",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815486724,
+   "lat": 34.8036143,
+   "lon": -5.5597105,
+   "tags": {
+    "addr:city": "Ouazzane ⵡⴰⵣⴰⵏ وزان",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Projet Centre Hospitalier Provincial d'Ouezzane"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815486726,
+   "lat": 34.7974555,
+   "lon": -5.5789704,
+   "tags": {
+    "addr:city": "Ouazzane ⵡⴰⵣⴰⵏ وزان",
+    "addr:street": "QCXC+2F7, Ouazzane",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Centre de Santé Urbain المركز الصحي الحضري",
+    "operator": "Centre de santé",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815486727,
+   "lat": 34.8017803,
+   "lon": -5.5767769,
+   "tags": {
+    "addr:city": "Ouazzane ⵡⴰⵣⴰⵏ وزان",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Centre de Santé Urbain 9 Juillet",
+    "operator": "Ministère de la Santé Maroc",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815486728,
+   "lat": 34.7965183,
+   "lon": -5.5644632,
+   "tags": {
+    "addr:city": "Ouazzane وزان",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مصحة متعددة الاختصاصات وزان دار الضمانة",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815516503,
+   "lat": 34.7990076,
+   "lon": -5.5882348,
+   "tags": {
+    "addr:city": "Ouazzane ⵡⴰⵣⴰⵏ وزان",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Hôpital Abou El Kacem Zahraoui_Ouazzane مستشفى أبو القاسم الزهراوي وزان",
+    "operator": "hospital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815618481,
+   "lat": 35.4647749,
+   "lon": -6.0269395,
+   "tags": {
+    "addr:city": "Assilah",
+    "addr:street": "Avenue du 2 Mars",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12815701962,
+   "lat": 35.4677114,
+   "lon": -6.0344082,
+   "tags": {
+    "addr:city": "Assilah",
+    "addr:street": "Avenue Ibn Rochd شارع ابن رشد",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Le Croissant Rouge d'Asilah",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12846726229,
+   "lat": 35.2373441,
+   "lon": -3.928308,
+   "tags": {
+    "addr:city": "Al Hoceima",
+    "addr:street": "Rue l'Egypte",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "C. d'oncologie d'Al Hoceima"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12846991817,
+   "lat": 35.7708912,
+   "lon": -5.8072381,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue Aboubakr Razi",
+    "amenity": "hospital",
+    "fax": "+212 5 39 34 04 04",
+    "healthcare": "hospital",
+    "name": "Clinique Tingis",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13067630487,
+   "lat": 35.7706014,
+   "lon": -5.8146093,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:postcode": "90060",
+    "addr:street": "Rue de Fès",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "Centre de Santé Said Noussairi",
+    "name:ar": "المركز الصحي سعيد النصيري",
+    "phone": "+212 6 63 61 32 42"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13294747985,
+   "lat": 35.7687742,
+   "lon": -5.7622203,
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:postcode": "90000",
+    "addr:street": "Rue Plage Badisse, Tour B, 1er étage, Porte 3",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "healthcare:speciality": "general",
+    "name": "Cabinet médical de Tanja Balia – Dr Sofia Daad",
+    "name:ar": "عيادة طبية بطنجة البالية – د. صوفية داد",
+    "website": "https://www.drsofiadaad.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13743864901,
+   "lat": 34.5194273,
+   "lon": -4.6459826,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Clinical Inéa Taounate مستشفى متخصص"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13745269901,
+   "lat": 34.5339977,
+   "lon": -4.6380192,
+   "tags": {
+    "healthcare": "laboratory",
+    "name": "Laboratoire d'Analyses Médicales Taounate Bio"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13755934403,
+   "lat": 34.5344065,
+   "lon": -4.9683983,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى الوردزاغ"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13760199101,
+   "lat": 35.6079982,
+   "lon": -5.2704884,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز الزهراء للحجامة و العلاج البديل"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13762411301,
+   "lat": 35.7872652,
+   "lon": -5.8343749,
+   "tags": {
+    "amenity": "hospital",
+    "name": "المركز الصحي الحضري الدرادب",
+    "name:fr": "Centre de Santé Urbain Dradeb"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13765658301,
+   "lat": 35.624602,
+   "lon": -5.290814,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى العهد الجديد",
+    "name:fr": "New Covenant Hospital"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13765775301,
+   "lat": 34.548772,
+   "lon": -4.641901,
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre Echifa De Kinésithérapie & Physiothérapie",
+    "opening_hours": "Mo-Sa 09:00-01:00",
+    "phone": "+212 6 90 68 18 81"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13766599702,
+   "lat": 35.6809426,
+   "lon": -5.3298389,
+   "tags": {
+    "amenity": "hospital",
+    "name": "المركز الصحي القلعة",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13770363904,
+   "lat": 35.783576,
+   "lon": -5.826432,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مصحة الرازي"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13779782207,
+   "lat": 35.619051,
+   "lon": -5.28817,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Hôpital de Jour Martil"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13789136904,
+   "lat": 34.768882,
+   "lon": -4.526105,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى عمومي"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13796214007,
+   "lat": 35.770388,
+   "lon": -5.825675,
+   "tags": {
+    "amenity": "clinic",
+    "name": "Cabinet Dr Imane El Fatemi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13827510345,
+   "lat": 35.7869368,
+   "lon": -5.8201577,
+   "tags": {
+    "addr:city": "Tanger طنجة",
+    "addr:country": "MA",
+    "addr:housenumber": "18",
+    "addr:postcode": "90000",
+    "addr:street": "Rue Hasnouna",
+    "amenity": "hospital",
+    "contact:facebook": "https://www.facebook.com/p/Clinique-Riad-Marshan-61578736643701/",
+    "contact:instagram": "https://www.instagram.com/clinique_riad_marshan/",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiology;ophthalmology;radiology;oncology;paediatric_surgery;cardiothoracic_surgery",
+    "name": "Clinique Riad Marshan",
+    "opening_hours": "24/7",
+    "phone": "+212 6 61 40 56 04",
+    "website": "https://cliniqueriadmarshan.ma/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14045527389,
+   "lat": 35.8887777,
+   "lon": -5.3151607,
+   "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "HC Ceuta",
+    "phone": "+34956922531",
+    "website": "https://hc-ceuta.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14045580374,
+   "lat": 35.8884996,
+   "lon": -5.3091914,
+   "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Ceuta Medical Center",
+    "phone": "+34 956 51 11 76",
+    "website": "https://www.ceutamedicalcenter.es/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14045580375,
+   "lat": 35.888468,
+   "lon": -5.3086691,
+   "tags": {
+    "healthcare": "laboratory",
+    "name": "Laboratorio Ceuta Medical Center",
+    "phone": "+34956 51 32 78",
+    "website": "https://www.ceutamedicalcenter.es/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14045580376,
+   "lat": 35.8887638,
+   "lon": -5.3087673,
+   "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Policlínica Virgen de África",
+    "phone": "+34956510783"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14393445701,
+   "lat": 34.9439306,
+   "lon": -4.3268988,
+   "tags": {
+    "amenity": "doctors",
+    "internet_access": "wlan",
+    "name": "مستشفى حمان الفطواكي ايت عزة"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 4075323,
+   "center": {
+    "lat": 35.1689918,
+    "lon": -5.2634057
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre provincial spécialisé de psychiatrie",
+    "phone": "+212 6 61 11 36 74",
+    "social_facility:for": "mental_health",
+    "type": "multipolygon"
+   }
+  },
+  {
+   "type": "way",
+   "id": 122398955,
+   "center": {
+    "lat": 35.7781906,
+    "lon": -5.8282592
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Boulevard Moulay Rachid شارع مولاي رشيد",
+    "amenity": "hospital",
+    "fax": "+212 5 39 93 08 56",
+    "healthcare": "hospital",
+    "name": "Hôpital Mohammed V",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 150856463,
+   "center": {
+    "lat": 35.2338198,
+    "lon": -3.9255847
+   },
+   "tags": {
+    "addr:city": "Al Hoceima",
+    "addr:street": "Avenue Mohammed 5 شارع محمد الخامس",
+    "amenity": "hospital",
+    "fax": "+212 5 39 84 06 62",
+    "healthcare": "hospital",
+    "name": "Clinique Bades",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "way",
+   "id": 150999396,
+   "center": {
+    "lat": 35.5868035,
+    "lon": -5.3468001
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Av. des FAR",
+    "amenity": "hospital",
+    "fax": "+212 5 39 99 94 84",
+    "healthcare": "hospital",
+    "name": "Clinique rif"
+   }
+  },
+  {
+   "type": "way",
+   "id": 150999624,
+   "center": {
+    "lat": 35.5844993,
+    "lon": -5.3467761
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Avenue Beyrout",
+    "amenity": "hospital",
+    "fax": "+212 5 39 99 00 36",
+    "healthcare": "hospital",
+    "name": "Centre de dialyse Arrayane"
+   }
+  },
+  {
+   "type": "way",
+   "id": 167287850,
+   "center": {
+    "lat": 34.6695391,
+    "lon": -4.6212776
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 167449397,
+   "center": {
+    "lat": 34.5177814,
+    "lon": -4.6462989
+   },
+   "tags": {
+    "amenity": "hospital",
+    "designation": "Clinique de Taounate",
+    "healthcare": "hospital",
+    "name": "Clinique de Taounate"
+   }
+  },
+  {
+   "type": "way",
+   "id": 167453193,
+   "center": {
+    "lat": 34.5219661,
+    "lon": -4.6408908
+   },
+   "tags": {
+    "amenity": "hospital",
+    "designation": "Hopital de Taounate",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hopital de Taounate"
+   }
+  },
+  {
+   "type": "way",
+   "id": 211899564,
+   "center": {
+    "lat": 35.5689951,
+    "lon": -5.3822046
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Av. Hassan II",
+    "amenity": "hospital",
+    "fax": "+212 5 39 96 26 00",
+    "healthcare": "hospital",
+    "name": "Clinique an-Nakhil"
+   }
+  },
+  {
+   "type": "way",
+   "id": 211974412,
+   "center": {
+    "lat": 35.5707363,
+    "lon": -5.3854731
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Av. Mohamed V",
+    "amenity": "hospital",
+    "fax": "+212 5 39 96 42 52",
+    "healthcare": "hospital",
+    "name": "Clinique Tétouan"
+   }
+  },
+  {
+   "type": "way",
+   "id": 248718105,
+   "center": {
+    "lat": 34.7990181,
+    "lon": -5.5882554
+   },
+   "tags": {
+    "addr:postcode": "16200",
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Abi Kacem Zehraoui أبي قاسم الزهراوي",
+    "name:ar": "أبي قاسم الزهراوي",
+    "name:fr": "Abi Kacem Zehraoui"
+   }
+  },
+  {
+   "type": "way",
+   "id": 290629790,
+   "center": {
+    "lat": 34.7979889,
+    "lon": -5.5853067
+   },
+   "tags": {
+    "amenity": "doctors",
+    "building": "yes",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "type": "way",
+   "id": 293247182,
+   "center": {
+    "lat": 35.6917865,
+    "lon": -5.3299838
+   },
+   "tags": {
+    "addr:city": "MDiq",
+    "addr:street": "Avenue Annaser",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hopital Mohamed 6",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 297605167,
+   "center": {
+    "lat": 35.1686501,
+    "lon": -5.2708994
+   },
+   "tags": {
+    "addr:city": "Chefchaouen",
+    "addr:street": "AV Jamaleddine Al Afghani",
+    "amenity": "hospital",
+    "fax": "+212 5 39 98 62 44",
+    "healthcare": "hospital",
+    "name": "Hôpital Mohamed V"
+   }
+  },
+  {
+   "type": "way",
+   "id": 305583432,
+   "center": {
+    "lat": 35.1684934,
+    "lon": -5.2712294
+   },
+   "tags": {
+    "addr:city": "Chefchaouen",
+    "addr:street": "AV Jamaleddine Al Afghani",
+    "amenity": "hospital",
+    "fax": "+212 5 39 98 62 44",
+    "healthcare": "hospital",
+    "name": "Hopital Mohamed V"
+   }
+  },
+  {
+   "type": "way",
+   "id": 358448283,
+   "center": {
+    "lat": 34.7967083,
+    "lon": -5.5910347
+   },
+   "tags": {
+    "amenity": "doctors",
+    "building": "yes",
+    "healthcare": "doctor",
+    "name": "Centre Meriem Kinésithérapie مركز مريم",
+    "name:ar": "مركز مريم",
+    "name:fr": "Centre Meriem Kinésithérapie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 358448285,
+   "center": {
+    "lat": 34.7976404,
+    "lon": -5.5807646
+   },
+   "tags": {
+    "amenity": "doctors",
+    "building": "yes",
+    "healthcare": "doctor",
+    "name": "Centre Azhar Kinésithérapie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 358688501,
+   "center": {
+    "lat": 35.7894876,
+    "lon": -5.8183982
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue Assad Ibn Al Farrat",
+    "amenity": "hospital",
+    "fax": "+212 5 39 93 42 42",
+    "healthcare": "hospital",
+    "name": "hôpital al kortobi",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 363347283,
+   "center": {
+    "lat": 35.8884287,
+    "lon": -5.3277718
+   },
+   "tags": {
+    "addr:city": "Ceuta",
+    "addr:postcode": "51001",
+    "addr:street": "Avenida Otero",
+    "building": "yes",
+    "healthcare": "doctor",
+    "name": "Centro de Salud Otero",
+    "phone": "+34 956527724"
+   }
+  },
+  {
+   "type": "way",
+   "id": 363354239,
+   "center": {
+    "lat": 35.8804231,
+    "lon": -5.3418244
+   },
+   "tags": {
+    "addr:postcode": "51003",
+    "addr:street": "Loma Colmenar",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Universitario de Ceuta",
+    "name:es": "Hospital Universitario de Ceuta",
+    "name:fr": "Hôpital universitaire de Ceuta",
+    "operator": "Ingesa",
+    "operator:type": "public",
+    "phone": "+34 856907000",
+    "website": "http://www.areasanitariaceuta.es",
+    "wikidata": "Q87762692"
+   }
+  },
+  {
+   "type": "way",
+   "id": 380117212,
+   "center": {
+    "lat": 35.1750779,
+    "lon": -5.285553
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital psychiatrique"
+   }
+  },
+  {
+   "type": "way",
+   "id": 411183375,
+   "center": {
+    "lat": 35.6832423,
+    "lon": -5.9218464
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 417732221,
+   "center": {
+    "lat": 35.7654364,
+    "lon": -5.7979814
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Route de Tétouan",
+    "amenity": "clinic",
+    "fax": "+212 5 39 34 07 47",
+    "healthcare": "clinic",
+    "name": "Clinique Bennis مصحة بنيس",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "way",
+   "id": 475665966,
+   "center": {
+    "lat": 35.7509724,
+    "lon": -5.8283569
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue Indonesie",
+    "amenity": "hospital",
+    "fax": "+212 6 01 41 99 90",
+    "healthcare": "hospital",
+    "name": "Hôpital Mohammed VI",
+    "operator": "hopital",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "way",
+   "id": 478960842,
+   "center": {
+    "lat": 35.1037181,
+    "lon": -3.8405878
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 484204214,
+   "center": {
+    "lat": 35.5732887,
+    "lon": -5.3556967
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Av. Abdelkhalek Torres",
+    "amenity": "hospital",
+    "fax": "+212 5 35 99 87 50",
+    "healthcare": "hospital",
+    "name": "Hôpital Sanyat Rmel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 511059739,
+   "center": {
+    "lat": 35.7753803,
+    "lon": -5.770132
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue 14 زنقة",
+    "amenity": "hospital",
+    "fax": "+212 6 49 65 29 95",
+    "healthcare": "hospital",
+    "name": "Polyclinique CNSS"
+   }
+  },
+  {
+   "type": "way",
+   "id": 564951388,
+   "center": {
+    "lat": 35.7782078,
+    "lon": -5.8225022
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue Mahatma Gandi",
+    "amenity": "hospital",
+    "fax": "+212 6 90 45 11 76",
+    "healthcare": "hospital",
+    "name": "Hôpital Espagnol",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 581751845,
+   "center": {
+    "lat": 35.7761802,
+    "lon": -5.8063461
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Avenue Omar Bnou Khattab",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Laboratoire D'Analyses Médicales de Tanger"
+   }
+  },
+  {
+   "type": "way",
+   "id": 584963784,
+   "center": {
+    "lat": 35.7402262,
+    "lon": -5.8055707
+   },
+   "tags": {
+    "addr:street": "Avenue Aicha al-Moussafir",
+    "amenity": "doctors",
+    "building": "yes",
+    "healthcare": "doctor",
+    "name": "Cabinet Medical",
+    "source": "Kaart Ground Survey 2018"
+   }
+  },
+  {
+   "type": "way",
+   "id": 585202490,
+   "center": {
+    "lat": 35.750779,
+    "lon": -5.8295211
+   },
+   "tags": {
+    "addr:street": "Avenue Martil",
+    "amenity": "doctors",
+    "building": "yes",
+    "healthcare": "doctor",
+    "name": "Medecin",
+    "source": "Kaart Ground Survey 2018"
+   }
+  },
+  {
+   "type": "way",
+   "id": 585202494,
+   "center": {
+    "lat": 35.7473475,
+    "lon": -5.8288758
+   },
+   "tags": {
+    "addr:street": "P4605",
+    "amenity": "doctors",
+    "building": "yes",
+    "healthcare": "doctor",
+    "name": "Medecin",
+    "source": "Kaart Ground Survey 2018"
+   }
+  },
+  {
+   "type": "way",
+   "id": 585535631,
+   "center": {
+    "lat": 35.7792464,
+    "lon": -5.8310481
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Avenue Sidi Amar",
+    "amenity": "clinic",
+    "fax": "+212 5 39 33 14 00",
+    "healthcare": "clinic",
+    "name": "Clinique Sidi Amar",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "way",
+   "id": 586432801,
+   "center": {
+    "lat": 35.7761171,
+    "lon": -5.8373073
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue al-Moujahidine",
+    "amenity": "clinic",
+    "building": "yes",
+    "fax": "+212 5 39 94 82 27",
+    "healthcare": "clinic",
+    "name": "Cabinets de Pédiatrie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 586728054,
+   "center": {
+    "lat": 35.7448383,
+    "lon": -5.8303612
+   },
+   "tags": {
+    "amenity": "doctors",
+    "building": "yes",
+    "healthcare": "doctor",
+    "name": "Clinique Achifaa",
+    "source": "Kaart Ground Survey 2018"
+   }
+  },
+  {
+   "type": "way",
+   "id": 587062462,
+   "center": {
+    "lat": 35.7699061,
+    "lon": -5.8095036
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Avenue Abderrahmane Youssoufi",
+    "amenity": "clinic",
+    "fax": "+212 5 39 32 25 58",
+    "healthcare": "clinic",
+    "name": "Clinique Assalam",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "way",
+   "id": 587335799,
+   "center": {
+    "lat": 35.6829906,
+    "lon": -5.921976
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Chraka",
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre Ahmad Bin Zayed Al Nahyan De Traitement des Cancers",
+    "operator": "hopital",
+    "operator:type": "public",
+    "source": "Kaart Ground Survey 2018"
+   }
+  },
+  {
+   "type": "way",
+   "id": 736805477,
+   "center": {
+    "lat": 35.6066966,
+    "lon": -5.4499269
+   },
+   "tags": {
+    "addr:city": "Saadina",
+    "addr:street": "Route principale de Saddina",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre De sante Saadina"
+   }
+  },
+  {
+   "type": "way",
+   "id": 737744536,
+   "center": {
+    "lat": 35.5901009,
+    "lon": -5.3517106
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Avenue Jbel Boukhafer",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre Médical Boujarrah"
+   }
+  },
+  {
+   "type": "way",
+   "id": 737752781,
+   "center": {
+    "lat": 35.5809744,
+    "lon": -5.3624421
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "Av. Cheikh Ben Laarbi Alaoui",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Centre de Sante Touila",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789166411,
+   "center": {
+    "lat": 35.7845305,
+    "lon": -5.8212436
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue Sidi Bourqia",
+    "amenity": "hospital",
+    "fax": "+212 5 39 93 12 88",
+    "healthcare": "hospital",
+    "name": "Hopital Italien المستشفى الإيطالي",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789174103,
+   "center": {
+    "lat": 35.238852,
+    "lon": -3.9390368
+   },
+   "tags": {
+    "addr:city": "Al Hoceima",
+    "addr:street": "Rue Irak",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Mohamed V",
+    "name:ar": "مستشفى محمد الخامس",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789177945,
+   "center": {
+    "lat": 35.7777167,
+    "lon": -5.8100344
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Rue Allal Ben Abdallah",
+    "amenity": "hospital",
+    "fax": "+212 5 39 94 69 76",
+    "healthcare": "hospital",
+    "name": "Croissant Rouge",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789181764,
+   "center": {
+    "lat": 35.5715071,
+    "lon": -5.3874731
+   },
+   "tags": {
+    "addr:city": "Tétouan",
+    "addr:street": "HJC6+MX5",
+    "amenity": "hospital",
+    "fax": "+212 5 39 70 13 10",
+    "healthcare": "hospital",
+    "name": "Clinique croissant Rouge"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789182445,
+   "center": {
+    "lat": 34.508325,
+    "lon": -4.2601019
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital de Kaf El Ghar",
+    "name:fr": "Hôpital de Kaf El Ghar"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789183399,
+   "center": {
+    "lat": 34.5702685,
+    "lon": -5.9559741
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Mechra Bel Ksiri",
+    "name:ar": "مستشفى مشرع بلقصيري",
+    "name:fr": "Hôpital Mechra Bel Ksiri"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789267614,
+   "center": {
+    "lat": 34.9446968,
+    "lon": -4.3275306
+   },
+   "tags": {
+    "addr:city": "Targuist ⵜⴰⵔⴳⵉⵙⵜ تارجيست",
+    "addr:street": "طريق الوحدة",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "مستشفى حمان الفطواكي ايت عزة",
+    "operator": "ministere de la santé Maroc",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789300603,
+   "center": {
+    "lat": 34.9955192,
+    "lon": -5.9061766
+   },
+   "tags": {
+    "addr:city": "Ksar-el-Kebir القصر الكبير",
+    "addr:street": "Quartier Oulad Hmaid",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre de Santé Urbain \"Oulad Hmaid\""
+   }
+  },
+  {
+   "type": "way",
+   "id": 789778445,
+   "center": {
+    "lat": 34.993954,
+    "lon": -5.9029802
+   },
+   "tags": {
+    "addr:city": "Ksar-el-Kebir القصر الكبير",
+    "addr:street": "Avenue Hassan II, Route de Rabat",
+    "amenity": "hospital",
+    "fax": "+212 5 39 91 88 06",
+    "healthcare": "hospital",
+    "name": "Hopital Provincial de Ksar El Kébir"
+   }
+  },
+  {
+   "type": "way",
+   "id": 789800644,
+   "center": {
+    "lat": 35.6197939,
+    "lon": -5.2740769
+   },
+   "tags": {
+    "addr:city": "Martil",
+    "addr:street": "Avenue Al Masira Khadra",
+    "amenity": "hospital",
+    "fax": "+212 5 39 97 92 46",
+    "healthcare": "hospital",
+    "name": "Centre De Sante Martil",
+    "operator": "hopital",
+    "operator:type": "public"
+   }
+  },
+  {
+   "type": "way",
+   "id": 871505068,
+   "center": {
+    "lat": 35.6837521,
+    "lon": -5.9258114
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "chraka",
+    "amenity": "hospital",
+    "fax": "+212 5 39 39 24 65",
+    "healthcare": "hospital",
+    "name": "CHU de Tanger-Tétouan-Al Hoceima",
+    "official_name": "Centre Hospitalier Universitaire de Tanger-Tétouan-Al Hoceima",
+    "operator": "centre",
+    "operator:type": "public",
+    "short_name": "CHU TTA",
+    "website": "https://chutanger.ma"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1007591774,
+   "center": {
+    "lat": 35.7775687,
+    "lon": -5.8270735
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Boulevard Moulay Rachid شارع مولاي رشيد",
+    "amenity": "clinic",
+    "fax": "+212 5 39 93 32 93",
+    "healthcare": "clinic",
+    "name": "Clinique Val Fleuri"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1189867407,
+   "center": {
+    "lat": 35.7715937,
+    "lon": -5.7853316
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Route de Malabata",
+    "amenity": "hospital",
+    "fax": "+212 5 39 30 90 90",
+    "healthcare": "hospital",
+    "name": "International Clinic of Tangier",
+    "operator": "clinic",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1206485292,
+   "center": {
+    "lat": 35.1738422,
+    "lon": -3.8711355
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre Sante Ait Youssef Ou Ali"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1242229574,
+   "center": {
+    "lat": 35.5104321,
+    "lon": -5.4231156
+   },
+   "tags": {
+    "addr:city": "Bni Karrich بن قريش",
+    "addr:street": "Rte de Ben Karrich",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Ben Karrich"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1326144502,
+   "center": {
+    "lat": 35.7445247,
+    "lon": -5.8618678
+   },
+   "tags": {
+    "addr:city": "Tanger",
+    "addr:street": "Boulevard Moulay Rachid شارع مولاي رشيد",
+    "amenity": "hospital",
+    "fax": "+212 5 39 31 98 98",
+    "healthcare": "hospital",
+    "name": "AKDITAL : Hôpital Privé de Tanger",
+    "operator": "hopital",
+    "operator:type": "private"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1444798113,
+   "center": {
+    "lat": 35.8855936,
+    "lon": -5.3072551
+   },
+   "tags": {
+    "addr:city": "Ceuta",
+    "addr:postcode": "51002",
+    "addr:street": "Calle Manuel Leria",
+    "amenity": "clinic",
+    "healthcare": "centre",
+    "name": "Centro de Salud Recinto Sur",
+    "operator": "Instituto Nacional de Gestión Sanitaria (INGESA)",
+    "operator:type": "government",
+    "phone": "+34 956514030",
+    "website": "http://www.areasanitariaceuta.es/atencion-primaria/centros-de-salud/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1547030549,
+   "center": {
+    "lat": 35.422876,
+    "lon": -5.1216479
+   },
+   "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى بني سعيد"
+   }
+  }
+ ]
+}
