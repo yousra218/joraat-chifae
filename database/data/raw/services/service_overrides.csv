@@ -1,0 +1,13 @@
+establishment_name,category_code,service_code,action,note
+Centre d'oncologie,HIR,ONCOLOGIE,add,Centre d'oncologie du CHU de Tanger
+Centre d'oncologie,HIR,URGENCES,remove,Pas de service d'urgences générales
+Centre d'oncologie,HIR,MEDECINE_GENERALE,remove,Établissement spécialisé
+Centre d'oncologie,HIR,CARDIOLOGIE,remove,Établissement spécialisé
+Centre d'oncologie,HIR,SOINS_DENTAIRES,remove,Établissement spécialisé
+Hôpital mère enfant Mohamed VI,HIR,ACCOUCHEMENT,add,Hôpital mère-enfant du CHU de Tanger
+Hôpital mère enfant Mohamed VI,HIR,GYNECO_OBSTETRIQUE,add,Hôpital mère-enfant du CHU de Tanger
+Hôpital mère enfant Mohamed VI,HIR,PEDIATRIE,add,Hôpital mère-enfant du CHU de Tanger
+Hôpital mère enfant Mohamed VI,HIR,CARDIOLOGIE,remove,Hôpital mère-enfant
+Hôpital mère enfant Mohamed VI,HIR,SOINS_DENTAIRES,remove,Hôpital mère-enfant
+Hôpital des spécialité Mohamed VI,HIR,CHIRURGIE_GENERALE,add,Hôpital des spécialités du CHU de Tanger
+C. d'oncologie d'Al Hoceima,CRO,IMAGERIE,add,Imagerie nécessaire au suivi des cancers (hypothèse)

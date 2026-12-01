@@ -1,0 +1,29 @@
+service_code,service_name,domain,description
+SOINS_INFIRMIERS,Soins infirmiers,Soins de base,"Pansements, injections, petits soins"
+VACCINATION,Vaccination,Prévention,Vaccination des enfants et des adultes (programme national)
+SUIVI_GROSSESSE,Suivi de grossesse,Mère et enfant,Consultations prénatales et postnatales
+PLANIFICATION_FAMILIALE,Planification familiale,Mère et enfant,Conseil et méthodes de contraception
+SANTE_ENFANT,Santé de l'enfant,Mère et enfant,"Suivi de la croissance, nutrition, maladies courantes de l'enfant"
+MEDECINE_GENERALE,Consultation de médecine générale,Consultations,Consultation par un médecin généraliste
+MALADIES_CHRONIQUES,Suivi des maladies chroniques,Consultations,"Diabète, hypertension et autres maladies chroniques"
+SANTE_MENTALE,Santé mentale (écoute et orientation),Santé mentale,Premier accueil et orientation vers un spécialiste
+ACCOUCHEMENT,Accouchement,Mère et enfant,Accouchement et soins obstétricaux d'urgence de base
+URGENCES_PROXIMITE,Urgences de proximité,Urgences,Prise en charge des urgences simples et orientation
+URGENCES,Urgences hospitalières 24h/24,Urgences,Service d'accueil des urgences d'un hôpital
+HOSPITALISATION,Hospitalisation,Hôpital,Séjour en service hospitalier
+CHIRURGIE_GENERALE,Chirurgie générale,Hôpital,Interventions chirurgicales courantes
+PEDIATRIE,Pédiatrie,Mère et enfant,Consultation et hospitalisation des enfants
+GYNECO_OBSTETRIQUE,Gynécologie-obstétrique,Mère et enfant,Consultation spécialisée et maternité
+IMAGERIE,Imagerie médicale (radiologie),Examens,"Radiographie, échographie et autres examens d'imagerie"
+LABORATOIRE,Analyses biologiques (laboratoire),Examens,Prises de sang et analyses médicales
+REEDUCATION,Rééducation,Hôpital,Kinésithérapie et rééducation fonctionnelle
+CONSULTATIONS_SPECIALISEES,Consultations spécialisées,Consultations,"ORL, ophtalmologie, dermatologie, médecine interne, etc."
+CARDIOLOGIE,Cardiologie,Consultations,Maladies du cœur et des vaisseaux
+SOINS_DENTAIRES,Soins bucco-dentaires,Consultations,Soins dentaires et stomatologie
+REANIMATION,Réanimation,Hôpital,Soins intensifs pour les patients en état grave
+GROSSESSE_A_RISQUE,Suivi de grossesse à risque,Mère et enfant,Suivi spécialisé des grossesses à risque
+DEPISTAGE_CANCERS,Dépistage des cancers du sein et du col,Prévention,Programme national de dépistage précoce
+TUBERCULOSE,Dépistage et traitement de la tuberculose,Maladies respiratoires,"Diagnostic, traitement et suivi de la tuberculose"
+MALADIES_RESPIRATOIRES,Maladies respiratoires chroniques,Maladies respiratoires,"Asthme, BPCO : diagnostic et suivi"
+ONCOLOGIE,Oncologie (traitement du cancer),Hôpital,Prise en charge et traitement des cancers
+PSYCHIATRIE,Psychiatrie,Santé mentale,Consultation et hospitalisation psychiatriques
