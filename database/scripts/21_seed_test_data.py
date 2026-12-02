@@ -29,6 +29,8 @@ Usage :
     python scripts/21_seed_test_data.py --supprimer  # supprime les données de test
 """
 import argparse
+import hashlib
+import os
 import random
 import sqlite3
 import sys
@@ -46,6 +48,7 @@ DB_FILE = BASE_DIR / "db" / "joraat_chifae.db"
 SEED = 2026                          # même graine = mêmes données
 TEST_DOMAIN = "@test.joraat-chifae.ma"
 TEST_PATIENT_PREFIX = "TEST-P"
+TEST_PASSWORD = "Test1234!"          # mot de passe de TOUS les comptes staff de test
 
 STAFFED_PER_PROVINCE = 3             # établissements avec comptes staff, par province
 N_REPORTS = 120
@@ -97,6 +100,15 @@ REVIEW_COMMENTS = {
 # ==================================================
 # 2. OUTILS
 # ==================================================
+
+def hash_password(password: str) -> str:
+    """Empreinte du mot de passe, au même format que backend/app/core/security.py :
+    pbkdf2_sha256$iterations$sel$empreinte"""
+    iterations = 600_000
+    salt = os.urandom(16)
+    digest = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, iterations)
+    return f"pbkdf2_sha256${iterations}${salt.hex()}${digest.hex()}"
+
 
 def iso(dt) -> str:
     return dt.strftime("%Y-%m-%d %H:%M:%S") if isinstance(dt, datetime) else dt.isoformat()
@@ -194,15 +206,17 @@ def main() -> int:
             staffed.extend(pick)
 
         staff_by_est = {}
+        test_password_hash = hash_password(TEST_PASSWORD)   # même mot de passe pour tous
         n = 0
         for e in staffed:
             for role in ("responsable", "agent"):
                 n += 1
                 cur.execute("""
-                    INSERT INTO staff_accounts (establishment_id, full_name, email, role, created_at)
-                    VALUES (?, ?, ?, ?, ?)
+                    INSERT INTO staff_accounts (establishment_id, full_name, email, role,
+                                                password_hash, created_at)
+                    VALUES (?, ?, ?, ?, ?, ?)
                 """, (e[0], f"TEST {role.capitalize()} {e[1]}",
-                      f"staff{n:03d}{TEST_DOMAIN}", role,
+                      f"staff{n:03d}{TEST_DOMAIN}", role, test_password_hash,
                       iso(random_moment(rng, today, HISTORY_DAYS + 30))))
                 staff_by_est.setdefault(e[0], []).append(cur.lastrowid)
 
@@ -347,6 +361,7 @@ def main() -> int:
                 FROM staff_accounts sa JOIN health_establishments he USING (establishment_id)
                 WHERE sa.email LIKE '%{TEST_DOMAIN}' ORDER BY sa.staff_id LIMIT 4"""):
             print(f"  {email:<34} {name}")
+        print(f"Mot de passe de tous les comptes de test : {TEST_PASSWORD}")
         print("\nDonnées de test créées avec succès !")
         return 0
 

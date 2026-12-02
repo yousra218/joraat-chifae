@@ -91,6 +91,7 @@ CREATE TABLE IF NOT EXISTS staff_accounts (
     full_name TEXT NOT NULL,
     email TEXT NOT NULL UNIQUE,
     role TEXT NOT NULL DEFAULT 'agent',     -- agent, responsable
+    password_hash TEXT,                     -- empreinte du mot de passe (jamais le mot de passe)
     is_active INTEGER NOT NULL DEFAULT 1,
     created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
 
