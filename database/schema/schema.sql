@@ -1,3 +1,4 @@
+
 PRAGMA foreign_keys = ON;
 
 -- 1. Table des emplacements physiques
@@ -185,3 +186,89 @@ CREATE INDEX IF NOT EXISTS idx_reports_establishment
     ON patient_reports (establishment_id, status);
 CREATE INDEX IF NOT EXISTS idx_reviews_establishment
     ON patient_reviews (establishment_id);
+
+-- ==================================================================
+-- HORAIRES D'OUVERTURE (script 22, décision D10)
+-- ==================================================================
+-- Jours : 1 = lundi ... 7 = dimanche (norme ISO). Heures au format HH:MM.
+-- Un jour sans ligne = fermé (sauf services ouverts 24h/24).
+
+-- 12. Horaires habituels par catégorie (services de jour : consultations, vaccination...)
+CREATE TABLE IF NOT EXISTS category_hours (
+    category_code TEXT NOT NULL,
+    day_of_week INTEGER NOT NULL,
+    open_time TEXT NOT NULL,
+    close_time TEXT NOT NULL,
+    evidence TEXT NOT NULL,
+    source TEXT,
+
+    PRIMARY KEY (category_code, day_of_week, open_time),
+    CHECK (day_of_week BETWEEN 1 AND 7),
+    CHECK (open_time < close_time),
+    CHECK (evidence IN ('officiel', 'observe', 'hypothese'))
+);
+
+-- 13. Services assurés 24h/24 et 7j/7, par catégorie (urgences, accouchement...)
+CREATE TABLE IF NOT EXISTS category_services_24h (
+    category_code TEXT NOT NULL,
+    service_code TEXT NOT NULL,
+    evidence TEXT NOT NULL,
+    source TEXT,
+
+    PRIMARY KEY (category_code, service_code),
+    FOREIGN KEY (service_code) REFERENCES services(service_code),
+    CHECK (evidence IN ('officiel', 'observe', 'hypothese'))
+);
+
+-- 14. Horaires propres à un établissement : remplacent ceux de sa catégorie,
+--     UNIQUEMENT pour les jours cités. closed = 1 : établissement fermé ce jour-là.
+CREATE TABLE IF NOT EXISTS establishment_hours (
+    hours_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    establishment_id INTEGER NOT NULL,
+    day_of_week INTEGER NOT NULL,
+    open_time TEXT,
+    close_time TEXT,
+    closed INTEGER NOT NULL DEFAULT 0,
+    note TEXT,
+
+    FOREIGN KEY (establishment_id) REFERENCES health_establishments(establishment_id),
+    CHECK (day_of_week BETWEEN 1 AND 7),
+    CHECK ((closed = 1 AND open_time IS NULL AND close_time IS NULL)
+        OR (closed = 0 AND open_time IS NOT NULL AND open_time < close_time))
+);
+
+-- 15. Périodes à horaires spéciaux pour les services de jour (ex. Ramadan)
+CREATE TABLE IF NOT EXISTS special_hours_periods (
+    period_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    label TEXT NOT NULL,
+    start_date TEXT NOT NULL,
+    end_date TEXT NOT NULL,
+    open_time TEXT NOT NULL,
+    close_time TEXT NOT NULL,
+    note TEXT,
+
+    CHECK (end_date >= start_date),
+    CHECK (open_time < close_time)
+);
+
+-- 16. Vue : horaires de jour réels de chaque établissement, jour par jour :
+--     ses propres horaires pour les jours qu'il définit, sinon ceux de sa catégorie
+CREATE VIEW IF NOT EXISTS v_establishment_hours AS
+SELECT eh.establishment_id, eh.day_of_week, eh.open_time, eh.close_time, 'etablissement' AS origin
+FROM establishment_hours eh
+WHERE eh.closed = 0
+UNION ALL
+SELECT he.establishment_id, ch.day_of_week, ch.open_time, ch.close_time, 'categorie' AS origin
+FROM health_establishments he
+JOIN category_hours ch ON ch.category_code = he.category_code
+WHERE NOT EXISTS (SELECT 1 FROM establishment_hours eh
+                  WHERE eh.establishment_id = he.establishment_id
+                    AND eh.day_of_week = ch.day_of_week);
+
+-- 17. Vue : services réellement offerts ET assurés 24h/24 par chaque établissement
+CREATE VIEW IF NOT EXISTS v_establishment_services_24h AS
+SELECT v.establishment_id, v.service_code
+FROM v_establishment_services v
+JOIN health_establishments he ON he.establishment_id = v.establishment_id
+JOIN category_services_24h c ON c.category_code = he.category_code
+                            AND c.service_code = v.service_code;

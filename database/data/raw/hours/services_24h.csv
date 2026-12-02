@@ -1,0 +1,24 @@
+category_code,service_code,evidence,source
+HPr,URGENCES,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HPr,HOSPITALISATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HPr,ACCOUCHEMENT,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HPr,REANIMATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HP,URGENCES,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HP,HOSPITALISATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HP,ACCOUCHEMENT,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HP,REANIMATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HR,URGENCES,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HR,HOSPITALISATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HR,ACCOUCHEMENT,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HR,REANIMATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HIR,URGENCES,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HIR,HOSPITALISATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HIR,ACCOUCHEMENT,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+HIR,REANIMATION,observe,"Communiqué MSPS 2025, hôpital universitaire de proximité Sbata (urgences et soins critiques 24h/24)"
+CSR-2,ACCOUCHEMENT,observe,"UNICEF Maroc, Dar Al Oumouma (centre de santé avec personnel et matériel d'accouchement 24h/24)"
+CSU-2,ACCOUCHEMENT,observe,"UNICEF Maroc, Dar Al Oumouma (centre de santé avec personnel et matériel d'accouchement 24h/24)"
+CSR-2,URGENCES_PROXIMITE,hypothese,Unité d'urgences de proximité des CSR-2 (communiqués MSPS) ; ouverture 24h/24 supposée
+HPsyR,HOSPITALISATION,hypothese,Établissement avec hospitalisation : continuité des soins supposée
+HPsyP,HOSPITALISATION,hypothese,Établissement avec hospitalisation : continuité des soins supposée
+CPU,HOSPITALISATION,hypothese,Établissement avec hospitalisation : continuité des soins supposée
+CRO,HOSPITALISATION,hypothese,Établissement avec hospitalisation : continuité des soins supposée
