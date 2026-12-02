@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from app.routers import establishments, reports, reviews, services
+from app.routers import establishments, reports, reviews, services, staff
 
 # Création de l'application FastAPI
 app = FastAPI(
@@ -14,6 +14,7 @@ app.include_router(services.router)
 app.include_router(establishments.router)
 app.include_router(reports.router)
 app.include_router(reviews.router)
+app.include_router(staff.router)
 
 
 # Première route de test
