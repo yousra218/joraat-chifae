@@ -10,3 +10,5 @@ venv/
 # Copies de sauvegarde de la base
 database/db/*_sauvegarde*.db
 database/db/*_avant*.db
+# La base est reconstruite par database/build_database.py
+database/db/*.db
