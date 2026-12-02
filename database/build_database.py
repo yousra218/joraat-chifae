@@ -32,6 +32,7 @@ STEPS = [
 
 def main() -> int:
     skip_test_data = "--sans-test" in sys.argv
+    DB_FILE.parent.mkdir(parents=True, exist_ok=True)
 
     # 1. Sauvegarder puis supprimer l'ancienne base
     if DB_FILE.exists():
