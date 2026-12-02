@@ -2,6 +2,7 @@
 Routes liées aux établissements : trouver ceux qui offrent un service, afficher une fiche.
 """
 from datetime import datetime
+from urllib.parse import urlencode
 
 from fastapi import APIRouter, HTTPException, Query
 
@@ -188,4 +189,59 @@ def get_establishment(establishment_id: int):
         "alerts": [dict(a) for a in alerts],
         "rating": dict(rating),
         "last_reviews": [dict(r) for r in last_reviews],
+    }
+
+    # ==================================================
+# 3. GUIDAGE : comment aller du patient à l'établissement ?
+# ==================================================
+
+# Modes de déplacement acceptés par Google Maps
+TRAVEL_MODES = {"driving": "voiture", "walking": "à pied", "transit": "transports en commun"}
+
+
+@router.get("/{establishment_id}/directions")
+def get_directions(
+    establishment_id: int,
+    lat: float = Query(..., description="Latitude du patient"),
+    lon: float = Query(..., description="Longitude du patient"),
+    mode: str = Query("driving", description="driving, walking ou transit"),
+):
+    """Lien Google Maps prêt à ouvrir, distance à vol d'oiseau et avertissement sur la position."""
+    if mode not in TRAVEL_MODES:
+        raise HTTPException(status_code=400, detail=f"Mode inconnu : {mode}. Choix : {list(TRAVEL_MODES)}")
+
+    connection = get_connection()
+    try:
+        row = connection.execute("""
+            SELECT he.establishment_name, pl.commune, pl.latitude, pl.longitude, pl.geo_confidence
+            FROM health_establishments he
+            LEFT JOIN physical_locations pl ON pl.location_id = he.location_id
+            WHERE he.establishment_id = ?
+        """, (establishment_id,)).fetchone()
+    finally:
+        connection.close()
+
+    if not row:
+        raise HTTPException(status_code=404, detail=f"Établissement inconnu : {establishment_id}")
+    if row["latitude"] is None:
+        raise HTTPException(status_code=422, detail="Cet établissement n'a pas encore de position GPS")
+
+    # Lien officiel Google Maps : ouvre l'itinéraire dans l'application ou le navigateur
+    google_maps_url = "https://www.google.com/maps/dir/?" + urlencode({
+        "api": 1,
+        "origin": f"{lat},{lon}",
+        "destination": f"{row['latitude']},{row['longitude']}",
+        "travelmode": mode,
+    })
+
+    return {
+        "establishment_id": establishment_id,
+        "name": row["establishment_name"],
+        "commune": row["commune"],
+        "destination": {"latitude": row["latitude"], "longitude": row["longitude"]},
+        "mode": TRAVEL_MODES[mode],
+        "straight_distance_km": round(distance_km(lat, lon, row["latitude"], row["longitude"]), 1),
+        "position_confidence": row["geo_confidence"],
+        "position_message": POSITION_MESSAGES.get(row["geo_confidence"], "Position inconnue."),
+        "google_maps_url": google_maps_url,
     }
