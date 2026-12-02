@@ -1,2 +1,12 @@
-
+# Python
 __pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets et configuration locale
+.env
+
+# Copies de sauvegarde de la base
+database/db/*_sauvegarde*.db
+database/db/*_avant*.db
